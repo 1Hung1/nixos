@@ -1,13 +1,12 @@
 {
   flake.modules.nixos.programs-desktop =
-    { inputs, ... }:
+    { inputs, pkgs, ... }:
     {
       # Import needed stuff
       imports = [
         inputs.umbriel.nixosModules.default
         inputs.noctalia.nixosModules.default
         inputs.luciole.nixosModules.default
-        inputs.peepers.nixosModules.default
       ];
 
       # Enable umbriel and noctalia
@@ -23,7 +22,7 @@
       services.gvfs.enable = true; # for drive mounting and features
 
       # Enable peepers for a process manager/system monitor
-      programs.peepers.enable = true;
+      environment.systemPackages = [ inputs.peepers.packages.${pkgs.stdenv.hostPlatform.system}.default ];
       services.udisks2.enable = true; # drive health
     };
 }
