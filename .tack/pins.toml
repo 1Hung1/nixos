@@ -33,10 +33,6 @@ exclude_follow = ["nixpkgs"]
 url = "noctalia:noctalia-greeter/cachix"
 exclude_follow = ["nixpkgs"]
 
-[inputs.luciole]
-url = "noctalia:luciole/cachix"
-exclude_follow = ["nixpkgs"]
-
 [inputs.chaotic-nyx]
 url = "gh:chaotic-cx/nyx/nyxpkgs-unstable"
 exclude_follow = ["nixpkgs"]
