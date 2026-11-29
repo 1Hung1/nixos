@@ -6,7 +6,6 @@
       imports = [
         inputs.umbriel.nixosModules.default
         inputs.noctalia.nixosModules.default
-        inputs.luciole.nixosModules.default
       ];
 
       # Enable umbriel and noctalia
@@ -16,10 +15,5 @@
       # Enable oo7-daemon for a keyring daemon
       services.oo7.enable = true;
       security.pam.services.ly.oo7.enable = true;
-
-      # Enable Luciole for a filemanager
-      programs.luciole.enable = true;
-      services.gvfs.enable = true; # for drive mounting and features
-      services.udisks2.enable = true; # drive health
     };
 }
