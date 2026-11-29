@@ -50,9 +50,6 @@ url = "gh:ryantm/agenix"
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
 
-[inputs.peepers]
-url = "gh:weegs710/peepers/cachix"
-
 [tack]
 recomposable = true
 type = "flake"

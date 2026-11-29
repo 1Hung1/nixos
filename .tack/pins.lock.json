@@ -10,7 +10,6 @@
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
-    "peepers": "github:weegs710/peepers/cachix",
     "qtengine": "github:kossLAN/qtengine",
     "umbriel": "github:noctalia-dev/umbriel/cachix"
   },
@@ -102,15 +101,6 @@
     "rev": "e8061a1a6e35f0e2c0a5b639c81d2f1d17e16104",
     "narHash": "sha256-sWOM8W3ZdscZJJQM5nsUl8j/YZcOEl3ZGIEBawo3JGQ=",
     "lastModified": 1795914115,
-    "public": true
-  },
-  "peepers": {
-    "type": "github",
-    "owner": "weegs710",
-    "repo": "peepers",
-    "rev": "92dc5192e2cf3b3ab523d2da5ea82102388c68e8",
-    "narHash": "sha256-ptAppCz/pGogbNa+TFqqBO3PtLRSzaXycQJazUOGMtA=",
-    "lastModified": 1795905397,
     "public": true
   },
   "qtengine": {
