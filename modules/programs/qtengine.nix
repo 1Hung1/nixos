@@ -19,13 +19,13 @@
             style = "breeze";
 
             font = {
-              family = "JetBrainsMono Nerd Font Mono";
+              family = "Lilex Nerd Font Mono";
               size = 12;
               weight = -1;
             };
 
             fontFixed = {
-              family = "JetBrainsMono Nerd Font Mono";
+              family = "Lilex Nerd Font Mono";
               size = 12;
               weight = -1;
             };

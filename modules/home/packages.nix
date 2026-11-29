@@ -6,7 +6,7 @@
       home.packages = with pkgs; [
         inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default # my web browser, change if needed
         fastfetch
-        nerd-fonts.jetbrains-mono
+        nerd-fonts.lilex
         adw-gtk3
       ];
     };

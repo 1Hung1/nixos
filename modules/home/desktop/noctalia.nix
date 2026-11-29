@@ -40,7 +40,7 @@
             };
           };
           shell = {
-            font_family = "JetBrainsMono Nerd Font Mono";
+            font_family = "Lilex Nerd Font Mono";
             telemetry_enabled = true;
             polkit_agent = true;
             panel_anchor_bar = "default";

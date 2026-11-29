@@ -7,10 +7,10 @@
       include=~/.config/foot/themes/noctalia
 
       [main]
-      font=JetBrainsMono Nerd Font Mono:size=12
-      font-bold=JetBrainsMono Nerd Font Mono:style=Bold:size=12
-      font-italic=JetBrainsMono Nerd Font Mono:style=Italic:size=12
-      font-bold-italic=JetBrainsMono Nerd Font Mono:style=Bold Italic:size=12
+      font=Lilex Nerd Font Mono:size=12
+      font-bold=Lilex Nerd Font Mono:style=Bold:size=12
+      font-italic=Lilex Nerd Font Mono:style=Italic:size=12
+      font-bold-italic=Lilex Nerd Font Mono:style=Bold Italic:size=12
 
       [cursor]
       style=block
