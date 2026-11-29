@@ -17,10 +17,12 @@
         extra-substituters = [
           "https://noctalia.cachix.org"
           "https://cache.manic.systems"
+          "https://peepers.cachix.org"
         ];
         extra-trusted-public-keys = [
           "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
           "cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s="
+          "peepers.cachix.org-1:rP90IXXdICg4J7eVWuddscdW8QCobU/a945JKWcxWF8="
         ];
       };
     };

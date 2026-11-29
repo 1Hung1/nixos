@@ -38,6 +38,10 @@ exclude_follow = ["nixpkgs"]
 url = "noctalia:noctalia-greeter/cachix"
 exclude_follow = ["nixpkgs"]
 
+[inputs.luciole]
+url = "noctalia:luciole/cachix"
+exclude_follow = ["nixpkgs"]
+
 [inputs.qtengine]
 url = "gh:kossLAN/qtengine"
 
@@ -53,6 +57,9 @@ url = "gh:denful/import-tree"
 
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
+
+[inputs.peepers]
+url = "gh:weegs710/peepers/cachix"
 
 [tack]
 recomposable = true

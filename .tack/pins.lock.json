@@ -7,9 +7,11 @@
     "home-manager": "github:nix-community/home-manager",
     "import-tree": "github:denful/import-tree",
     "lanzaboote": "github:nix-community/lanzaboote",
+    "luciole": "github:noctalia-dev/luciole/cachix",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
+    "peepers": "github:weegs710/peepers/cachix",
     "qtengine": "github:kossLAN/qtengine",
     "tack": "github:manic-systems/tack",
     "umbriel": "github:noctalia-dev/umbriel/cachix"
@@ -27,9 +29,9 @@
     "type": "github",
     "owner": "chaotic-cx",
     "repo": "nyx",
-    "rev": "631a9a9088e79b6bce4a5f30b683a6fd30ba8bd0",
-    "narHash": "sha256-8Y4AfHkMHNVkNNjsPVAabkmuZ48f1nulAA51yYRokVI=",
-    "lastModified": 1795789042,
+    "rev": "ad6ed555d660b439a436d05fb061026d28e6f520",
+    "narHash": "sha256-J3CQNx72i/3bZQHAO0KCVHMDU39pKLEivbJ5AH21stY=",
+    "lastModified": 1795858159,
     "public": true
   },
   "flake-parts": {
@@ -77,13 +79,22 @@
     "lastModified": 1794657966,
     "public": true
   },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "5087e308d89b5b97be705908b7434aff95f70f3d",
+    "narHash": "sha256-ovZyhU9HFoHQZQZ4A5oYx7pE8ZGLGwjdj247g01esjI=",
+    "lastModified": 1795905959,
+    "public": true
+  },
   "nixpkgs": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "58d0d3e9d527ca7263be6a45d1f86eacdc700dab",
-    "narHash": "sha256-fD1nLSQM8tFob51/thCOr49JIAIjoqybAY27/+hwZQI=",
-    "lastModified": 1795546490,
+    "rev": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+    "narHash": "sha256-lyvlcjA/bJySrgwKiEoIYFNkDJM6aOck6/9gGRm9He4=",
+    "lastModified": 1795761588,
     "public": true
   },
   "noc-greeter": {
@@ -99,9 +110,18 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "87c63f1ccdc71c4972673153d7e52c95cc5b6f3f",
-    "narHash": "sha256-uLJ/a1bKIRidCRedgewNzv5H9zzBQ7DtocBSnX2HG+A=",
-    "lastModified": 1795847574,
+    "rev": "8ed1da7a97bb3f060813d1c3cea7eb186e549737",
+    "narHash": "sha256-394ei5W9K48uZdGY1w2NaelfiYQDrrqAV/egMGpU3P0=",
+    "lastModified": 1795900760,
+    "public": true
+  },
+  "peepers": {
+    "type": "github",
+    "owner": "weegs710",
+    "repo": "peepers",
+    "rev": "92dc5192e2cf3b3ab523d2da5ea82102388c68e8",
+    "narHash": "sha256-ptAppCz/pGogbNa+TFqqBO3PtLRSzaXycQJazUOGMtA=",
+    "lastModified": 1795905397,
     "public": true
   },
   "qtengine": {
@@ -126,9 +146,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "9300aa9d844087253e18c41ccbd883fc3d6ae61f",
-    "narHash": "sha256-35Dqm37Coxbgb0PITsLJGqC8R2eyuG7Lmvp0LujeCvo=",
-    "lastModified": 1795828019,
+    "rev": "1a7c1e68296979e4ea30f7f1e871e931fc3cb21c",
+    "narHash": "sha256-3ZQR9WUftZkFIicuCTqkS9gaeH+KGlPeup4AyF4i0IE=",
+    "lastModified": 1795908147,
     "public": true
   }
 }
