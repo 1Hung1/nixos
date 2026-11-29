@@ -7,9 +7,9 @@
         enable = true;
         settings = {
           cursor = {
-            theme = "Bibata-Modern-Classic";
-            size = 20;
-            path = pkgs.bibata-cursors;
+            theme = "breeze_cursors";
+            size = 24;
+            path = pkgs.kdePackages.breeze;
           };
         };
         passwordless-sync-users = [ "hung" ]; # change to your user name

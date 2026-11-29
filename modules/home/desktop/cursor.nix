@@ -2,9 +2,9 @@
   flake.modules.homeManager.desktop =
     { pkgs, ... }:
     let
-      cursorName = "Bibata-Modern-Classic";
-      cursorPackage = pkgs.bibata-cursors;
-      cursorSize = 20;
+      cursorName = "breeze_cursors";
+      cursorPackage = pkgs.kdePackages.breeze;
+      cursorSize = 24;
     in
     {
       home.pointerCursor = {
