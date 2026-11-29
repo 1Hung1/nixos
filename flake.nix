@@ -5,12 +5,13 @@
     args@{ self, ... }:
     let
       inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+      import-tree = import ./lib/import-tree.nix;
     in
     inputs.flake-parts.lib.mkFlake { inputs = args // inputs; } {
       imports = [
         inputs.flake-parts.flakeModules.modules
-        (inputs.import-tree ./modules)
-        (inputs.import-tree ./hosts)
+        (import-tree ./modules)
+        (import-tree ./hosts)
       ];
     };
 }
