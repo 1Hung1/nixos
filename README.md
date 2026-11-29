@@ -31,7 +31,7 @@ The repository separates reusable feature modules from host composition:
 
 ## Dendritic modules
 
-This repository follows the dendritic pattern: each `.nix` file under `modules/` or `hosts/` is a Flake-parts module. The `import-tree` input discovers and imports those files, so adding a module does not require maintaining a central import list.
+This repository follows the dendritic pattern: each `.nix` file under `modules/` or `hosts/` is a Flake-parts module. The `import-tree` lib file discovers and imports those files, so adding a module does not require maintaining a central import list.
 
 Modules commonly define features under `flake.modules.nixos.*` or `flake.modules.homeManager.*`. Host definitions compose those modules into `flake.nixosConfigurations.*`.
 
@@ -42,17 +42,18 @@ The root **`flake.nix`** is intentionally small:
   description = "1Hung1's nixos config";
 
   outputs =
-    { self, ... }@args:
+    args@{ self, ... }:
     let
       inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
+      import-tree = import ./lib/import-tree.nix;
     in
-    inputs.flake-parts.lib.mkFlake { inherit inputs; } {
+    inputs.flake-parts.lib.mkFlake { inputs = args // inputs; } {
       imports = [
         inputs.flake-parts.flakeModules.modules
-        (inputs.import-tree ./modules)
-        (inputs.import-tree ./hosts)
+        (import-tree ./modules)
+        (import-tree ./hosts)
       ];
-    };
+   };
 }
 ```
 
