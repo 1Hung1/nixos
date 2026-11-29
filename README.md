@@ -5,7 +5,7 @@ My personal NixOS configuration, built around **Flake-parts**, the **dendritic p
 The flake currently defines two personal `x86_64-linux` hosts:
 
 - **`solstice`** — my daily-driver laptop, using LUKS + LVM.
-- **`helios`** — my mini PC, using LVM.
+- **`helios`** — my mini PC, using LVM. (dead, drive died and eveyrthing is going downhill)
 
 These are examples of how I compose the modules, not generic installation targets.
 
