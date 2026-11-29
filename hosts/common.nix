@@ -17,7 +17,6 @@
     services-audio
     services-network
     services-noc-greeter
-    services-scheduler
 
     # Programs
     programs-desktop
