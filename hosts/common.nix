@@ -23,6 +23,7 @@
     programs-desktop
     programs-cli
     programs-qtengine
+    programs-font
 
     # Home Manager and users
     home-manager
