@@ -39,6 +39,7 @@
               thickness = 38;
             };
           };
+          dock.show_dots = true;
           shell = {
             font_family = "Lilex Nerd Font Mono";
             telemetry_enabled = true;
@@ -64,6 +65,7 @@
             umbriel_audio_provider_enabled = true;
             greeter_sync.auto_sync = true;
           };
+          notification.position = "bottom_right";
           theme = {
             mode = "dark";
             shell_mode = "dark";
