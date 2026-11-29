@@ -83,9 +83,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "5087e308d89b5b97be705908b7434aff95f70f3d",
-    "narHash": "sha256-ovZyhU9HFoHQZQZ4A5oYx7pE8ZGLGwjdj247g01esjI=",
-    "lastModified": 1795905959,
+    "rev": "2a4e92045a3ddabd32568b1b792279e036a9080f",
+    "narHash": "sha256-0rbf5hWjTVpObU302XRgiM7l0lLrCpkAvdwKZw4Hpp4=",
+    "lastModified": 1795917384,
     "public": true
   },
   "nixpkgs": {
@@ -110,9 +110,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "8ed1da7a97bb3f060813d1c3cea7eb186e549737",
-    "narHash": "sha256-394ei5W9K48uZdGY1w2NaelfiYQDrrqAV/egMGpU3P0=",
-    "lastModified": 1795900760,
+    "rev": "e8061a1a6e35f0e2c0a5b639c81d2f1d17e16104",
+    "narHash": "sha256-sWOM8W3ZdscZJJQM5nsUl8j/YZcOEl3ZGIEBawo3JGQ=",
+    "lastModified": 1795914115,
     "public": true
   },
   "peepers": {

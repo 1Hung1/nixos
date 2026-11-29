@@ -60,6 +60,7 @@ url = "gh:schembriaiden/helium-browser-nix-flake"
 
 [inputs.peepers]
 url = "gh:weegs710/peepers/cachix"
+exclude_follow = ["nixpkgs"]
 
 [tack]
 recomposable = true
