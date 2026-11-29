@@ -10,6 +10,5 @@
 
     # Other stuff
     services.speechd.enable = false;
-    services.flatpak.enable = true;
   };
 }
