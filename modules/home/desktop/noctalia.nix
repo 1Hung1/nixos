@@ -77,7 +77,6 @@
                 "kcolorscheme"
                 "umbriel"
                 "helix"
-                "luciole"
               ];
             };
           };
