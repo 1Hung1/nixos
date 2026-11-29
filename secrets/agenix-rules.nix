@@ -8,8 +8,7 @@ let
     solstice
     helios
   ];
-in
-{
+in {
   "wireguard-protonvpn-key.age".publicKeys = all;
   "login-password-hash.age".publicKeys = all;
   "github-token.age".publicKeys = all;

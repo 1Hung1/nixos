@@ -2,8 +2,7 @@
   config,
   inputs,
   ...
-}:
-let
+}: let
   baseModules = [
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
@@ -33,8 +32,7 @@ let
       ];
     }
   ];
-in
-{
+in {
   flake.nixosConfigurations.helios = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
