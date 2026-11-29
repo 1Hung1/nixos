@@ -71,7 +71,7 @@
             wallpaper_scheme = "vibrant";
             templates = {
               builtin_ids = [
-                "ghostty"
+                "foot"
                 "gtk3"
                 "gtk4"
                 "kcolorscheme"
