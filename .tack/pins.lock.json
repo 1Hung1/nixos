@@ -5,7 +5,6 @@
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "home-manager": "github:nix-community/home-manager",
-    "import-tree": "github:denful/import-tree",
     "lanzaboote": "github:nix-community/lanzaboote",
     "luciole": "github:noctalia-dev/luciole/cachix",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
@@ -13,7 +12,6 @@
     "noctalia": "github:noctalia-dev/noctalia/cachix",
     "peepers": "github:weegs710/peepers/cachix",
     "qtengine": "github:kossLAN/qtengine",
-    "tack": "github:manic-systems/tack",
     "umbriel": "github:noctalia-dev/umbriel/cachix"
   },
   "agenix": {
@@ -59,15 +57,6 @@
     "rev": "5f5abf5eb8de62d954232f3797b5bf4505656b91",
     "narHash": "sha256-Udjs2j0EkvK+qGXKHRIQwXWRgzNBIl4oXSUktuOzbmQ=",
     "lastModified": 1795827905,
-    "public": true
-  },
-  "import-tree": {
-    "type": "github",
-    "owner": "denful",
-    "repo": "import-tree",
-    "rev": "eb1b52eaecc57f7c136d07ae8a93e724dfecac46",
-    "narHash": "sha256-ljEMTXP/rH0tOvDzc9gzwww6KcHRPRnEHzd9lK48V7s=",
-    "lastModified": 1788467110,
     "public": true
   },
   "lanzaboote": {
@@ -133,22 +122,13 @@
     "lastModified": 1793242847,
     "public": true
   },
-  "tack": {
-    "type": "github",
-    "owner": "manic-systems",
-    "repo": "tack",
-    "rev": "673997981720feebb3870645932b6cfe6657db9f",
-    "narHash": "sha256-iRVnAKvQh5vC76QppovlxTklJf98EA+GYEY91loasy4=",
-    "lastModified": 1795748364,
-    "public": true
-  },
   "umbriel": {
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "1a7c1e68296979e4ea30f7f1e871e931fc3cb21c",
-    "narHash": "sha256-3ZQR9WUftZkFIicuCTqkS9gaeH+KGlPeup4AyF4i0IE=",
-    "lastModified": 1795908147,
+    "rev": "2c64bbafe52dc92aa6c6750e28b4a4aea2fafc42",
+    "narHash": "sha256-Bud2ILHh1JTJSNZ7L+OXy5QoxdyDT0xe4VF16UfXPNs=",
+    "lastModified": 1795919540,
     "public": true
   }
 }

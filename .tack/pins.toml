@@ -12,10 +12,6 @@ nixpkgs = [ "nixpkgs-lib", "nixpkgs"]
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs/nixos-unstable"
 
-[inputs.tack]
-url = "manic:tack"
-exclude_follow = ["nixpkgs"]
-
 [inputs.home-manager]
 url = "nix-community:home-manager"
 
@@ -24,7 +20,6 @@ url = "gh:hercules-ci/flake-parts"
 
 [inputs.lanzaboote]
 url = "nix-community:lanzaboote"
-exclude_follow = ["nixpkgs"]
 
 [inputs.noctalia]
 url = "noctalia:noctalia/cachix"
@@ -42,25 +37,21 @@ exclude_follow = ["nixpkgs"]
 url = "noctalia:luciole/cachix"
 exclude_follow = ["nixpkgs"]
 
-[inputs.qtengine]
-url = "gh:kossLAN/qtengine"
-
 [inputs.chaotic-nyx]
 url = "gh:chaotic-cx/nyx/nyxpkgs-unstable"
 exclude_follow = ["nixpkgs"]
 
+[inputs.qtengine]
+url = "gh:kossLAN/qtengine"
+
 [inputs.agenix]
 url = "gh:ryantm/agenix"
-
-[inputs.import-tree]
-url = "gh:denful/import-tree"
 
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
 
 [inputs.peepers]
 url = "gh:weegs710/peepers/cachix"
-exclude_follow = ["nixpkgs"]
 
 [tack]
 recomposable = true
