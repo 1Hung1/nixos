@@ -4,9 +4,9 @@
     "chaotic-nyx": "github:chaotic-cx/nyx/nyxpkgs-unstable",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
+    "helix": "github:helix-editor/helix",
     "home-manager": "github:nix-community/home-manager",
     "lanzaboote": "github:nix-community/lanzaboote",
-    "luciole": "github:noctalia-dev/luciole/cachix",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
@@ -49,6 +49,15 @@
     "lastModified": 1795765376,
     "public": true
   },
+  "helix": {
+    "type": "github",
+    "owner": "helix-editor",
+    "repo": "helix",
+    "rev": "1a3fdfda6dfdda4567af6093a6249bb2bb422fc6",
+    "narHash": "sha256-tiNf7Wy1KbrIUSDaXjOcxnpIN4zg9eQyXMC6gIEV0n4=",
+    "lastModified": 1795173314,
+    "public": true
+  },
   "home-manager": {
     "type": "github",
     "owner": "nix-community",
@@ -65,15 +74,6 @@
     "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
     "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
     "lastModified": 1794657966,
-    "public": true
-  },
-  "luciole": {
-    "type": "github",
-    "owner": "noctalia-dev",
-    "repo": "luciole",
-    "rev": "4a148596c035fac559b1e0e46ca52ed1a1e98dae",
-    "narHash": "sha256-G4dF/ndwsFt8TBpac3dhiLXmvchSLPc/2wUVuexZqmo=",
-    "lastModified": 1795931367,
     "public": true
   },
   "nixpkgs": {
@@ -111,6 +111,14 @@
     "narHash": "sha256-qITtV7EBgBOL59l9XvFQUUPBUnoGx0R1x8wvdPOtUC4=",
     "lastModified": 1793242847,
     "public": true
+  },
+  "rust-overlay": {
+    "type": "github",
+    "owner": "oxalica",
+    "repo": "rust-overlay",
+    "rev": "19e0e6c951a7a8a7d3232c64e58d26b89df44c60",
+    "narHash": "sha256-0psEeQjs1g9oWQ6eVVGlCom+X3/uHyr6jSMyHVU57u8=",
+    "lastModified": 1793870170
   },
   "umbriel": {
     "type": "github",

@@ -8,6 +8,7 @@ noctalia = "gh:noctalia-dev/{path}"
 [all_follow]
 home-manager = "home-manager"
 nixpkgs = [ "nixpkgs-lib", "nixpkgs"]
+rust-overlay = "rust-overlay"
 
 [inputs.nixpkgs]
 url = "gh:nixos/nixpkgs/nixos-unstable"
@@ -45,6 +46,9 @@ url = "gh:ryantm/agenix"
 
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
+
+[inputs.helix]
+url = "gh:helix-editor/helix"
 
 [tack]
 recomposable = true
