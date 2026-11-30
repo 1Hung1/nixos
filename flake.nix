@@ -8,8 +8,10 @@
     inputs.flake-parts.lib.mkFlake {inputs = args // inputs;} {
       imports = [
         inputs.flake-parts.flakeModules.modules
-        (import-tree ./modules)
-        (import-tree ./hosts)
+        (import-tree [
+          ./modules
+          ./hosts
+        ])
       ];
     };
 }
