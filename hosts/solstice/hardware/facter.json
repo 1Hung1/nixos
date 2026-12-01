@@ -1039,7 +1039,7 @@
         "fpu_exception": false,
         "cpuid_level": 32,
         "write_protect": false,
-        "tlb_size": 12141,
+        "tlb_size": 905,
         "clflush_size": 64,
         "cache_alignment": 64,
         "address_sizes": {
@@ -1541,9 +1541,9 @@
           "hex": "2009",
           "value": 8201
         },
-        "sysfs_id": "/devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-12/i2c-ASUP1301:00/0018:093A:2009.0001/input/input9",
+        "sysfs_id": "/devices/pci0000:00/0000:00:15.1/i2c_designware.1/i2c-11/i2c-ASUP1301:00/0018:093A:2009.0001/input/input9",
         "unix_device_names": [
-          "/dev/input/event7",
+          "/dev/input/event6",
           "/dev/input/ + handler"
         ]
       }
@@ -3212,12 +3212,12 @@
         "handle": 63,
         "name": "Firmware Version Info",
         "handles": [
-          81604378642,
-          85899345939,
-          90194313236,
-          94489280533,
-          98784247830,
-          244813135895,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
           57
         ]
       }
