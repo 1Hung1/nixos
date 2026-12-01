@@ -1,7 +1,13 @@
 {
   flake.modules.homeManager.terminal = {
     # foot terminal settings
-    programs.foot.enable = true;
+    programs.foot = {
+      enable = true;
+      server = {
+        enable = true;
+        systemdTarget = "graphical-session.target";
+      };
+    };
 
     xdg.configFile."foot/foot.ini".text = ''
       include=~/.config/foot/themes/noctalia
