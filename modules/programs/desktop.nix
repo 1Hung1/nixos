@@ -1,5 +1,9 @@
 {
-  flake.modules.nixos.programs-desktop = { inputs, pkgs, ... }: {
+  flake.modules.nixos.programs-desktop = {
+    inputs,
+    pkgs,
+    ...
+  }: {
     # Import needed stuff
     imports = [
       inputs.umbriel.nixosModules.default
