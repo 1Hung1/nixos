@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.programs-desktop = {inputs, ...}: {
+  flake.modules.nixos.programs-desktop = { inputs, pkgs, ... }: {
     # Import needed stuff
     imports = [
       inputs.umbriel.nixosModules.default
@@ -13,5 +13,12 @@
     # Enable oo7-daemon for a keyring daemon
     services.oo7.enable = true;
     security.pam.services.ly.oo7.enable = true;
+
+    # Enable needed desktop programs
+    environment.systemPackages = with pkgs; [
+      inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default # my web browser, change if needed
+      nerd-fonts.lilex
+      adw-gtk3
+    ];
   };
 }
