@@ -21,7 +21,7 @@ The repository separates reusable feature modules from host composition:
 | `.tack/default.nix` | Generated Tack resolver used by `flake.nix`; don't edit by hand |
 | `hosts/common.nix` | Shared module composition used by the hosts |
 | `hosts/solstice/` | Solstice host definition and machine-specific configuration |
-| `hosts/helios/` | Helios host definition and machine-specific configuration |
+| `hosts/helios/` | Helios host definition and machine-specific configuration (doesn't exist anymore, died on me) |
 | `modules/core/` | Bootloader, kernel, keyboard, Nix settings, system settings, Tack integration |
 | `modules/services/` | System services such as audio, networking, greeter, and scheduler |
 | `modules/programs/` | Desktop, CLI, and Qt-related configuration |
@@ -41,21 +41,20 @@ The root **`flake.nix`** is intentionally small:
 {
   description = "1Hung1's nixos config";
 
-  outputs =
-    args@{ self, ... }:
-    let
-      inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
-      import-tree = import ./lib/import-tree.nix;
-    in
-    inputs.flake-parts.lib.mkFlake { inputs = args // inputs; } {
+  outputs = args @ {self, ...}: let
+    inputs = (import ./.tack) {overrides = args.tackOverrides or {};};
+    import-tree = import ./lib/import-tree.nix;
+  in
+    inputs.flake-parts.lib.mkFlake {inputs = args // inputs;} {
       imports = [
         inputs.flake-parts.flakeModules.modules
-        (import-tree ./modules)
-        (import-tree ./hosts)
+        (import-tree [
+          ./modules
+          ./hosts
+        ])
       ];
-   };
-}
-```
+    };
+}```
 
 ## Flake inputs with Tack
 
@@ -82,8 +81,6 @@ The configurations in this repository are specific to my machines. The commands 
 
 ```sh
 sudo nixos-rebuild switch --flake .#solstice
-# or
-sudo nixos-rebuild switch --flake .#helios
 ```
 
 I normally use `nh os switch` from the repository.
