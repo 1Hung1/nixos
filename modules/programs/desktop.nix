@@ -17,7 +17,6 @@
     # Enable needed desktop programs
     environment.systemPackages = with pkgs; [
       inputs.helium.packages.${pkgs.stdenv.hostPlatform.system}.default # my web browser, change if needed
-      nerd-fonts.lilex
       adw-gtk3
     ];
   };

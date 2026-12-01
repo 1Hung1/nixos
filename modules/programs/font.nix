@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.programs-font = {pkgs, ...}: {
+  flake.modules.nixos.programs-font = { pkgs, ... }: {
     fonts.enableDefaultPackages = false;
 
     fonts.packages = with pkgs; [
@@ -9,6 +9,7 @@
       liberation_ttf
       unifont
       noto-fonts-color-emoji
+      nerd-fonts.lilex
     ];
   };
 }
