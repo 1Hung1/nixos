@@ -12,6 +12,7 @@
     services-audio
     services-network
     services-noc-greeter
+    services-flatpak
 
     # Programs
     programs-desktop
