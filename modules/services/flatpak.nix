@@ -6,7 +6,7 @@
       packages = [
         "org.vinegarhq.Sober"
       ];
-      services.flatpak.remotes = [
+      remotes = [
         {
           name = "flathub-beta";
           location = "https://flathub.org/beta-repo/flathub-beta.flatpakrepo";
