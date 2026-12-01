@@ -29,13 +29,6 @@
     hardware.firmware = [
       minimalLinuxFirmware
       pkgs.sof-firmware
-      pkgs.ipw2200-firmware
-      pkgs.rtl8192su-firmware
-      pkgs.rt5677-firmware
-      pkgs.rtl8761b-firmware
-      pkgs.zd1211fw
-      pkgs.alsa-firmware
-      pkgs.libreelec-dvb-firmware
     ];
   };
 }
