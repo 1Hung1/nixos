@@ -23,7 +23,6 @@ let
     hosts-secrets
     hosts-waydroid
     hosts-tempfiles
-    hosts-secureboot
     hosts-minimal-firmware
     hung-password
 
