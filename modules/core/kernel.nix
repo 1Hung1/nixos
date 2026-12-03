@@ -10,7 +10,7 @@
         "nowatchdog"
         "usbcore.autosuspend=1"
 
-        # Intel iGPU/dGPU kernel args
+        # Intel iGPU kernel args
         "i915.enable_psr=1"
         "i915.enable_fbc=1"
         "i915.enable_dc=2"

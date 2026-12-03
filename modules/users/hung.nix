@@ -1,4 +1,5 @@
-{ config, ... }: {
+{ config, ... }:
+{
   flake.modules.nixos.hung = { pkgs, ... }: {
     # Define a user account (change username if needed)
     users.users."hung" = {

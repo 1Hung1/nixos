@@ -1,6 +1,6 @@
 {
   flake.modules.homeManager.terminal = {
-    # Terminal configuration
+    # shell configuration
     programs = {
       zsh = {
         enable = true;

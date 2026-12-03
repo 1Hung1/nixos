@@ -1,9 +1,9 @@
 {
   flake.modules.homeManager.desktop = { inputs, ... }: {
-    # Import Umbriel home-manager plugin
+    # Import umbriel Home Manager module
     imports = [ inputs.umbriel.homeModules.default ];
 
-    # Set everything up
+    # umbriel settings
     programs.umbriel = {
       enable = true;
 
