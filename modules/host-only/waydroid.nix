@@ -1,6 +1,6 @@
 {
   flake.modules.nixos.hosts-waydroid = {pkgs, ...}: {
-    virtualization.waydroid = {
+    virtualisation.waydroid = {
       enable = true;
       package = pkgs.waydroid-nftables;
     };
