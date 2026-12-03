@@ -20,6 +20,7 @@
     hosts-protonvpn
     hosts-openssh
     hosts-secrets
+    hosts-waydroid
     hosts-tempfiles
     hosts-secureboot
     hosts-minimal-firmware
