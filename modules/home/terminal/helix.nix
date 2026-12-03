@@ -24,7 +24,7 @@
         };
         extraPackages = with pkgs; [
           nixd
-          alejandra
+          nixfmt-rs
         ];
 
         settings = {
@@ -87,13 +87,13 @@
 
         languages = {
           language-server.alejandra = {
-            command = "${pkgs.alejandra}/bin/alejandra";
+            command = "${pkgs.nixfmt-rs}/bin/nixfmt";
           };
           language = [
             {
               name = "nix";
               auto-format = true;
-              formatter.command = "${pkgs.alejandra}/bin/alejandra";
+              formatter.command = "${pkgs.nixpkgs-fmt}/bin/nixfmt";
             }
           ];
         };
