@@ -1,9 +1,9 @@
 {
   flake.modules.homeManager.desktop = { inputs, ... }: {
-    # Import Noctalia home-manager plugin
+    # Import Noctalia Home Manager module
     imports = [ inputs.noctalia.homeModules.default ];
 
-    # Noctalia settings
+    # noctalia settings
     programs.noctalia = {
       enable = true;
 
@@ -78,12 +78,13 @@
               "umbriel"
               "helix"
             ];
+            community_ids = [ "chromium-based" ];
           };
         };
         wallpaper = {
           directory = "~/Pictures/Wallpapers";
           transition_on_startup = true;
-          default.path = "~/Pictures/Wallpapers/forest.png";
+          default.path = "~/Pictures/Wallpapers/nixos.jpg";
         };
       };
     };
