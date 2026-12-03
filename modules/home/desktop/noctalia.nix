@@ -1,7 +1,7 @@
 {
-  flake.modules.homeManager.desktop = {inputs, ...}: {
+  flake.modules.homeManager.desktop = { inputs, ... }: {
     # Import Noctalia home-manager plugin
-    imports = [inputs.noctalia.homeModules.default];
+    imports = [ inputs.noctalia.homeModules.default ];
 
     # Noctalia settings
     programs.noctalia = {
@@ -10,7 +10,7 @@
       settings = {
         config_version = 20;
         bar = {
-          order = ["default"];
+          order = [ "default" ];
           default = {
             start = [
               "launcher"
@@ -18,7 +18,7 @@
               "active_window"
               "workspaces"
             ];
-            center = [];
+            center = [ ];
             end = [
               "wallpaper"
               "tray"

@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.boot = {pkgs, ...}: {
+  flake.modules.nixos.boot = { pkgs, ... }: {
     boot = {
       # Use CachyOS latest kernel and set kernel cmdline
       kernelPackages = pkgs.linuxPackages_cachyos;

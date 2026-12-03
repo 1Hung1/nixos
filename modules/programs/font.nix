@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.programs-font = {pkgs, ...}: {
+  flake.modules.nixos.programs-font = { pkgs, ... }: {
     fonts.enableDefaultPackages = false;
 
     fonts.packages = with pkgs; [

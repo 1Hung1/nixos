@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.programs-cli = {pkgs, ...}: {
+  flake.modules.nixos.programs-cli = { pkgs, ... }: {
     # System programs/executables go here
     environment.systemPackages = with pkgs; [
       helix

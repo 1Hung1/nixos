@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.services-network = {lib, ...}: {
+  flake.modules.nixos.services-network = { lib, ... }: {
     # Enable networking
     networking.networkmanager.enable = false;
     networking.useNetworkd = true;
@@ -21,7 +21,7 @@
           "1.0.0.1"
           "2606:4700:4700::1001"
         ];
-        Domains = ["~."];
+        Domains = [ "~." ];
       };
     };
   };

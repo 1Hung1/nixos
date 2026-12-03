@@ -1,7 +1,7 @@
 {
-  flake.modules.homeManager.desktop = {inputs, ...}: {
+  flake.modules.homeManager.desktop = { inputs, ... }: {
     # Import Umbriel home-manager plugin
-    imports = [inputs.umbriel.homeModules.default];
+    imports = [ inputs.umbriel.homeModules.default ];
 
     # Set everything up
     programs.umbriel = {
@@ -14,7 +14,7 @@
 
         # General settings
         general = {
-          autostart = ["noctalia"];
+          autostart = [ "noctalia" ];
           mod_key = "Super";
           xwayland = true;
           xwayland_native_resolution = true;

@@ -1,11 +1,11 @@
 {
-  flake.modules.nixos.hosts-waydroid = {pkgs, ...}: {
+  flake.modules.nixos.hosts-waydroid = { pkgs, ... }: {
     virtualisation.waydroid = {
       enable = true;
       package = pkgs.waydroid-nftables;
     };
 
     # Enable clipboard sharing
-    environment.systemPackages = [pkgs.wl-clipboard];
+    environment.systemPackages = [ pkgs.wl-clipboard ];
   };
 }

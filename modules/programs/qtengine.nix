@@ -1,44 +1,46 @@
 {
-  flake.modules.nixos.programs-qtengine = {
-    inputs,
-    pkgs,
-    ...
-  }: {
-    imports = [inputs.qtengine.nixosModules.default];
+  flake.modules.nixos.programs-qtengine =
+    {
+      inputs,
+      pkgs,
+      ...
+    }:
+    {
+      imports = [ inputs.qtengine.nixosModules.default ];
 
-    environment.systemPackages = with pkgs.kdePackages; [
-      breeze
-      breeze-icons
-    ];
+      environment.systemPackages = with pkgs.kdePackages; [
+        breeze
+        breeze-icons
+      ];
 
-    programs.qtengine = {
-      enable = true;
+      programs.qtengine = {
+        enable = true;
 
-      config = {
-        theme = {
-          colorScheme = "~/.local/share/color-schemes/noctalia.colors";
-          iconTheme = "breeze-dark";
-          style = "breeze";
+        config = {
+          theme = {
+            colorScheme = "~/.local/share/color-schemes/noctalia.colors";
+            iconTheme = "breeze-dark";
+            style = "breeze";
 
-          font = {
-            family = "Lilex Nerd Font Mono";
-            size = 12;
-            weight = -1;
+            font = {
+              family = "Lilex Nerd Font Mono";
+              size = 12;
+              weight = -1;
+            };
+
+            fontFixed = {
+              family = "Lilex Nerd Font Mono";
+              size = 12;
+              weight = -1;
+            };
           };
 
-          fontFixed = {
-            family = "Lilex Nerd Font Mono";
-            size = 12;
-            weight = -1;
+          misc = {
+            singleClickActivate = true;
+            menusHaveIcons = true;
+            shortcutsForContextMenus = true;
           };
-        };
-
-        misc = {
-          singleClickActivate = true;
-          menusHaveIcons = true;
-          shortcutsForContextMenus = true;
         };
       };
     };
-  };
 }
