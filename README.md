@@ -87,10 +87,10 @@ I normally use `nh os switch` from the repository.
 
 ## Using this configuration for your own host
 
-There is deliberately **no generic `normal` host or ready-made host template** in this repository. You are expected to create your own host configuration and select the modules that make sense for your hardware and setup. The existing `solstice` and `helios` configurations are reference implementations, not templates to copy wholesale.
+There is deliberately **no generic `normal` host or ready-made host template** in this repository. You are expected to create your own host configuration and select the modules that make sense for your hardware and setup. The existing `solstice` configurations are reference implementations, not templates to copy wholesale.
 
 1. Create a directory under `hosts/<hostname>/`.
-2. Add a host Flake-parts module that defines `flake.nixosConfigurations.<hostname>`, composing `hosts/common.nix` with the modules you want. Use `hosts/solstice/host.nix` and `hosts/helios/host.nix` to understand the composition pattern, then adapt it rather than copying machine-specific settings blindly.
+2. Add a host Flake-parts module that defines `flake.nixosConfigurations.<hostname>`, composing `hosts/common.nix` with the modules you want. Use `hosts/solstice/host.nix` to understand the composition pattern, then adapt it rather than copying machine-specific settings blindly.
 3. Generate the machine's hardware configuration on the target NixOS installation and place it under the host directory (for example, `hosts/<hostname>/hardware/hardware-configuration.nix`). Review it carefully.
 4. Add new files to Git so the flake can see them:
 
