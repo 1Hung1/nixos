@@ -33,6 +33,9 @@
       clean.dates = "daily";
     };
 
+    # Enable tack
+    programs.tack.enable = true;
+
     # Allow unfree packages
     nixpkgs.config.allowUnfree = true;
   };
