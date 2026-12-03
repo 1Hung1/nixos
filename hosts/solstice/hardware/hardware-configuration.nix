@@ -1,8 +1,6 @@
 {
   flake.modules.nixos.solstice =
     {
-      config,
-      lib,
       modulesPath,
       pkgs,
       ...
@@ -25,10 +23,6 @@
           intel-vaapi-driver
           vpl-gpu-rt
         ];
-      };
-
-      environment.sessionVariables = {
-        LIBVA_DRIVER_NAME = "iHD";
       };
 
       nixpkgs.hostPlatform = "x86_64-linux";
