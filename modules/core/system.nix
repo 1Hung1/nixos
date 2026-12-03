@@ -5,6 +5,6 @@
     i18n.defaultLocale = "en_US.UTF-8";
     security.sudo.enable = true;
 
-    system.stateVersion = "26.11";
+    system.stateVersion = "27.05";
   };
 }
