@@ -19,9 +19,6 @@ url = "nix-community:home-manager"
 [inputs.flake-parts]
 url = "gh:hercules-ci/flake-parts"
 
-[inputs.lanzaboote]
-url = "nix-community:lanzaboote"
-
 [inputs.noctalia]
 url = "noctalia:noctalia/cachix"
 exclude_follow = ["nixpkgs"]
