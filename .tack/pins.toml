@@ -50,6 +50,9 @@ url = "gh:helix-editor/helix"
 [inputs.nix-flatpak]
 url = "gh:gmodena/nix-flatpak"
 
+[inputs.cressida]
+url = "gh:Ly-sec/Cressida"
+
 [tack]
 recomposable = true
 type = "flake"
