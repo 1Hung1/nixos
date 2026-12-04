@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: EUPL-1.2
 # tack-managed resolver. delete this line to take ownership; tack will leave it alone afterwards.
 # tack-resolver: patched patchedDiff tag version signedBy groups archive defaultType nestedGroups topFollows public
+
 let
   inherit (builtins)
     addErrorContext
@@ -44,10 +45,7 @@ let
     ;
 
   validateInputNames =
-    {
-      value,
-      location,
-    }:
+    { value, location }:
     if !isList value || any (name: !isString name) value then
       throw "tack: ${location} must be an array of strings"
     else
@@ -354,10 +352,7 @@ let
           };
 
       checkFollowKeys =
-        {
-          follows,
-          location,
-        }:
+        { follows, location }:
         let
           scopedName = key: match "(flake|tack):(.*)" key;
           clashes = filter (key: scopedName key != null && follows ? ${elemAt (scopedName key) 1}) (
@@ -460,10 +455,7 @@ let
           };
 
       fetchFixed =
-        {
-          name,
-          entry,
-        }:
+        { name, entry }:
         let
           # tack update adds the file to the store under this name, see fetch_fixed_pin
           raw = derivation {
@@ -526,10 +518,7 @@ let
         unpacked.outPath + "/source";
 
       patchedTree =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           tree =
             lock.${name}.patched
@@ -555,10 +544,7 @@ let
       # tack builds patched trees and adds them to the store, so eval only
       # fetches a locked path and never builds
       fetchPatched =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           node = lock.${name} or { };
           tree = patchedTree { inherit name pin; };
@@ -774,10 +760,7 @@ let
       );
 
       buildPatched =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           tree = patchedTree { inherit name pin; };
           diff = resolverDir + "/diffs/${name}.diff";
@@ -916,10 +899,7 @@ let
       resolveFollowMeta = mapAttrs (_: target: selfMeta.${target} or { type = "upstream"; });
 
       resolveSpec =
-        {
-          upLock,
-          spec,
-        }:
+        { upLock, spec }:
         if isList spec then
           walkPath {
             inherit upLock;
@@ -957,10 +937,7 @@ let
             };
 
       followsFor =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           # a rule into this pin's own inputs would make that input follow itself
           prefix = name + "/";
@@ -1012,10 +989,7 @@ let
         any (rule: rule == "*" || rule == name || rule == "${side}:*" || rule == "${side}:${name}") rules;
 
       omitsFor =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           localOmitted = validateInputNames {
             value = pin.omit_inputs or [ ];
@@ -1064,10 +1038,7 @@ let
         go omit.layers;
 
       omittedInput =
-        {
-          side,
-          name,
-        }:
+        { side, name }:
         warn "tack: ${side} input '${name}' was omitted by omit_inputs, ${name} will be null" null;
 
       # `pin/input/...` walks the inputs that pin was evaluated with, as a flake.nix follows does
@@ -1170,10 +1141,7 @@ let
         };
 
       followOverridesForSide =
-        {
-          side,
-          policy,
-        }:
+        { side, policy }:
         followLayersForSide {
           inherit side policy;
           resolve = resolveFollows;
@@ -1181,10 +1149,7 @@ let
         };
 
       followMetaForSide =
-        {
-          side,
-          policy,
-        }:
+        { side, policy }:
         followLayersForSide {
           inherit side policy;
           resolve = resolveFollowMeta;
@@ -1527,10 +1492,7 @@ let
         );
 
       loadPin =
-        {
-          name,
-          pin,
-        }:
+        { name, pin }:
         let
           pinType =
             pin.type or (
