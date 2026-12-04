@@ -21,7 +21,6 @@ let
     hosts-protonvpn
     hosts-openssh
     hosts-secrets
-    hosts-waydroid
     hosts-tempfiles
     hosts-minimal-firmware
     hung-password
