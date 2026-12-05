@@ -2,7 +2,16 @@
   flake.modules.nixos.solstice = { pkgs, ... }: {
     systemd.services.battery-charge-threshold = {
       description = "Set battery charge thresholds";
-      wantedBy = [ "multi-user.target" ];
+      wantedBy = [
+        "multi-user.target"
+        "suspend.target"
+        "hibernate.target"
+      ];
+      after = [
+        "multi-user.target"
+        "suspend.target"
+        "hibernate.target"
+      ];
 
       serviceConfig = {
         Type = "oneshot";
