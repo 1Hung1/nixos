@@ -11,6 +11,7 @@
     services-main
     services-audio
     services-network
+    services-journald
     services-noc-greeter
     services-flatpak
 
