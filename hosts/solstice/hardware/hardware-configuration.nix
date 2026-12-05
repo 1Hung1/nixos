@@ -14,6 +14,8 @@
         }
       ];
 
+      boot.resumeDevice = "/dev/mapper/linux-swap";
+
       # Hardware configuration
       hardware.facter.reportPath = ./facter.json;
       hardware.graphics = {
