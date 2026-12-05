@@ -21,7 +21,16 @@
         enable = true;
         pkiBundle = "/var/lib/sbctl";
         configurationLimit = 4;
-        consoleMode = "max";
+
+        # lanzaboote settings
+        settings = ''
+          {
+            timeout = config.boot.loader.timeout;
+            console-mode = config.boot.loader.systemd-boot.consoleMode;
+            editor = config.boot.loader.systemd-boot.editor;
+            default = "nixos-*";
+          }
+        '';
 
         # Setup measured boot
         measuredBoot = {
