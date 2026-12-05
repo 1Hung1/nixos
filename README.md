@@ -1,6 +1,6 @@
 # nixos
 
-My personal NixOS configuration, built around **Flake-parts**, the **dendritic pattern**, and **Tack** for flake input management.
+My personal NixOS configuration, built around **flake-parts**, the **dendritic pattern**, and **tack** for flake input management.
 
 The flake currently defines two personal `x86_64-linux` hosts:
 
@@ -54,7 +54,8 @@ The root **`flake.nix`** is intentionally small:
         ])
       ];
     };
-}```
+}
+```
 
 ## Flake inputs with Tack
 
@@ -87,7 +88,7 @@ I normally use `nh os switch` from the repository.
 
 ## Using this configuration for your own host
 
-There is deliberately **no generic `normal` host or ready-made host template** in this repository. You are expected to create your own host configuration and select the modules that make sense for your hardware and setup. The existing `solstice` configurations are reference implementations, not templates to copy wholesale.
+There is deliberately **no generic `normal` host or ready-made host template** in this repository. You are expected to create your own host configuration and select the modules that make sense for your hardware and setup. The existing `solstice` configuration are reference implementations, not templates to copy wholesale.
 
 1. Create a directory under `hosts/<hostname>/`.
 2. Add a host Flake-parts module that defines `flake.nixosConfigurations.<hostname>`, composing `hosts/common.nix` with the modules you want. Use `hosts/solstice/host.nix` to understand the composition pattern, then adapt it rather than copying machine-specific settings blindly.
