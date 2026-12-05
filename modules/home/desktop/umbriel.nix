@@ -28,6 +28,7 @@
           prefer_no_csd = true;
           border_width = 4;
           corner_radius = 14;
+          opaque_fullscreen = true;
           blur = {
             enabled = true;
             optimized = true;
@@ -36,6 +37,7 @@
             noise = 0.02;
             contrast = 0.9;
             saturation = 1.1;
+            client_requests = false;
           };
           title_bar = {
             mode = "on";
