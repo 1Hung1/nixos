@@ -7,6 +7,7 @@
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "helix": "github:helix-editor/helix",
     "home-manager": "github:nix-community/home-manager",
+    "lanzaboote": "github:nix-community/lanzaboote",
     "nix-flatpak": "github:gmodena/nix-flatpak",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
@@ -75,6 +76,15 @@
     "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
     "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
     "lastModified": 1796442876,
+    "public": true
+  },
+  "lanzaboote": {
+    "type": "github",
+    "owner": "nix-community",
+    "repo": "lanzaboote",
+    "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
+    "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
+    "lastModified": 1794657966,
     "public": true
   },
   "nix-flatpak": {

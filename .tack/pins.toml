@@ -53,6 +53,9 @@ url = "gh:gmodena/nix-flatpak"
 [inputs.cressida]
 url = "gh:Ly-sec/Cressida"
 
+[inputs.lanzaboote]
+url = "nix-community:lanzaboote"
+
 [tack]
 recomposable = true
 type = "flake"
