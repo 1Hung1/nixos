@@ -28,18 +28,18 @@
     "type": "github",
     "owner": "chaotic-cx",
     "repo": "nyx",
-    "rev": "6d43764afc3f20a4791857efaf106da62294173d",
-    "narHash": "sha256-HzueyTaQ1wWoeB2qxEHc+RpfRRnBQchpFHZpGPBdyrE=",
-    "lastModified": 1796404688,
+    "rev": "39d23186536d139c23f33529a9a03286f13e725b",
+    "narHash": "sha256-oNGaeJHqu9IIrEIdYq4rcuG/pP8Bw+CxCmpRCwsw8B0=",
+    "lastModified": 1796470364,
     "public": true
   },
   "cressida": {
     "type": "github",
     "owner": "Ly-sec",
     "repo": "Cressida",
-    "rev": "dc3476165d9ca99136bb93f15076b626dbcfbaca",
-    "narHash": "sha256-CIFdG75cSbk2xPduK3Xo+oNhVmm22JH9eTQEzFG5DSw=",
-    "lastModified": 1796039055,
+    "rev": "aff79840cc5c43971d84b233ce579522b886232d",
+    "narHash": "sha256-fNbCQW82NDnS9M61nAzsYxy/vPSH7UDBsJHglnRflzw=",
+    "lastModified": 1796475978,
     "public": true
   },
   "flake-parts": {
@@ -55,9 +55,9 @@
     "type": "github",
     "owner": "schembriaiden",
     "repo": "helium-browser-nix-flake",
-    "rev": "4c3bc1540f3b8974194d95809b235af6ff540bfd",
-    "narHash": "sha256-cdBdte2louIvdYwL0VC+vDIcvOmC3GqbhcRYLMZcras=",
-    "lastModified": 1796289682,
+    "rev": "77fc1936850b4cf2f10275bbbbe237b445e32d55",
+    "narHash": "sha256-LoAUS+cHY3js9oXsEUY6C105Ky+uSOu+XAWAL8lo+Hc=",
+    "lastModified": 1796469794,
     "public": true
   },
   "helix": {
@@ -144,9 +144,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "f8698257149514848c50c208ee6008076e6def68",
-    "narHash": "sha256-24+NBvwr/WHNdxE3kdHFdIjNwCNqc9CLdxz4IhTIpkE=",
-    "lastModified": 1796441684,
+    "rev": "5f214937804ce321a6ae9461064811d9a4a5abb2",
+    "narHash": "sha256-PLdPKkqhLb+YxohdGKA4nWIECM8YiIhDu6Sbl0dLClk=",
+    "lastModified": 1796476304,
     "public": true
   }
 }
