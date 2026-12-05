@@ -21,6 +21,7 @@
         enable = true;
         pkiBundle = "/var/lib/sbctl";
         configurationLimit = 4;
+        consoleMode = "max";
 
         # Setup measured boot
         measuredBoot = {
