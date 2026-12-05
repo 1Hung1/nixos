@@ -18,7 +18,7 @@
             ];
           };
           HDMI-A-1 = {
-            scale = 1.5;
+            scale = 2;
             hdr = "on";
             direct_scanout = true;
             workspace_axis = "horizontal";
