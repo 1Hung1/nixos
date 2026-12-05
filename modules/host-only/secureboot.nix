@@ -4,6 +4,7 @@
       lib,
       inputs,
       pkgs,
+      config,
       ...
     }:
     {
@@ -23,14 +24,12 @@
         configurationLimit = 4;
 
         # lanzaboote settings
-        settings = ''
-          {
-            timeout = config.boot.loader.timeout;
-            console-mode = config.boot.loader.systemd-boot.consoleMode;
-            editor = config.boot.loader.systemd-boot.editor;
-            default = "nixos-*";
-          }
-        '';
+        settings = {
+          timeout = config.boot.loader.timeout;
+          console-mode = config.boot.loader.systemd-boot.consoleMode;
+          editor = config.boot.loader.systemd-boot.editor;
+          default = "nixos-*";
+        };
 
         # Setup measured boot
         measuredBoot = {
