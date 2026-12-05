@@ -32,5 +32,13 @@
         fsType = "vfat";
       };
     };
+
+    # Enable auto-triming and scrubing
+    services.fstrim.enable = true;
+    services.btrfs.autoScrub = {
+      enable = true;
+      interval = "monthly";
+      fileSystems = [ "/" ];
+    };
   };
 }
