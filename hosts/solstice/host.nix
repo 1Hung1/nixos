@@ -22,7 +22,6 @@ let
     hosts-openssh
     hosts-secrets
     hosts-secureboot
-    hosts-tempfiles
     hosts-minimal-firmware
     hung-password
 

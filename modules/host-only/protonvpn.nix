@@ -1,10 +1,6 @@
 {
   flake.modules.nixos.hosts-protonvpn =
-    {
-      config,
-      pkgs,
-      ...
-    }:
+    { config, pkgs, ... }:
     let
       vpnToggle = pkgs.writeShellScriptBin "vpn" ''
         case "$1" in

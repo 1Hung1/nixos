@@ -1,6 +1,6 @@
 {
-  flake.modules.homeManager.base = {
-    home.stateVersion = "27.05";
+  flake.modules.homeManager.base = { config, ... }: {
+    home.stateVersion = config.flake.meta.stateVersion;
 
     # Let Home Manager manage itself when changes are applied
     programs.home-manager.enable = true;

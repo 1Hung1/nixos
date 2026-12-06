@@ -3,6 +3,7 @@
     {
       inputs,
       pkgs,
+      config,
       ...
     }:
     {
@@ -16,7 +17,7 @@
             path = pkgs.kdePackages.breeze;
           };
         };
-        passwordless-sync-users = [ "hung" ]; # change to your user name
+        passwordless-sync-users = [ "${config.flake.meta.owner.system-name}" ];
       };
     };
 }

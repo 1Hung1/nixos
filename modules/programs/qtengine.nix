@@ -1,10 +1,6 @@
 {
   flake.modules.nixos.programs-qtengine =
-    {
-      inputs,
-      pkgs,
-      ...
-    }:
+    { inputs, pkgs, ... }:
     {
       imports = [ inputs.qtengine.nixosModules.default ];
 

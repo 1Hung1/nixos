@@ -1,10 +1,10 @@
 {
-  flake.modules.nixos.system = {
+  flake.modules.nixos.system = { config, ... }: {
     # Set time zone and locale (change if needed)
     time.timeZone = "Asia/Ho_Chi_Minh";
     i18n.defaultLocale = "en_US.UTF-8";
     security.sudo.enable = true;
 
-    system.stateVersion = "27.05";
+    system.stateVersion = config.flake.meta.stateVersion;
   };
 }

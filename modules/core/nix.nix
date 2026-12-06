@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.nix = {
+  flake.modules.nixos.nix = { config, ... }: {
     # Set Nix settings
     nix = {
       settings = {
@@ -9,7 +9,7 @@
           "pipe-operators"
         ];
         trusted-users = [
-          "@wheel"
+          "${config.flake.meta.owner.system-name}"
         ];
         auto-optimise-store = true;
 
@@ -31,6 +31,7 @@
       clean.enable = true;
       clean.extraArgs = "--keep-since 3d --keep 3";
       clean.dates = "daily";
+      flake = "/home/${config.flake.meta.owner.system-name}/nixos";
     };
 
     # Enable tack
