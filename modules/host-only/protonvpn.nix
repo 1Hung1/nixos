@@ -43,8 +43,10 @@
           };
           wireguardPeers = [
             {
-              PublicKey = "rgPoLtUhJ946CVYPkp8r3VL8KHUYSmTIrPo7Wsw9sn4=";
-              Endpoint = "151.243.141.165:51820";
+              PublicKey = "cFWV9L1uNf/u4Hiojt0u4G4E4I12WB65JRq7nkHl0ns=";
+              Endpoint = "195.242.214.114:51820";
+              # Uncomment the following line (delete the # symbol) to connect to Proton VPN using IPv6.
+              # Endpoint = [2a0d:5600:19:34::10]:51820;
               AllowedIPs = [
                 "0.0.0.0/0"
                 "::/0"
@@ -58,7 +60,10 @@
       systemd.network.networks = {
         "10-wg0" = {
           matchConfig.Name = "wg0";
-          address = [ "10.2.0.2/32" ];
+          address = [
+            "10.2.0.2/32"
+            "2a07:b944::2:2/128"
+          ];
           routes = [
             {
               Destination = "0.0.0.0/0";
@@ -78,7 +83,10 @@
             }
           ];
           networkConfig = {
-            DNS = [ "10.2.0.1" ];
+            DNS = [
+              "10.2.0.1"
+              "2a07:b944::2:1"
+            ];
             DNSDefaultRoute = true;
           };
           linkConfig = {
