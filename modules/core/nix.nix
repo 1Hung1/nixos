@@ -1,5 +1,9 @@
+{ config, ... }:
+let
+  inherit (config.flake.meta.owner) system-name;
+in
 {
-  flake.modules.nixos.nix = { config, ... }: {
+  flake.modules.nixos.nix = { ... }: {
     # Set Nix settings
     nix = {
       settings = {
@@ -9,7 +13,7 @@
           "pipe-operators"
         ];
         trusted-users = [
-          config.flake.meta.owner.system-name
+          system-name
         ];
         auto-optimise-store = true;
 
@@ -31,7 +35,7 @@
       clean.enable = true;
       clean.extraArgs = "--keep-since 3d --keep 3";
       clean.dates = "daily";
-      flake = "/home/${config.flake.meta.owner.system-name}/nixos";
+      flake = "/home/${system-name}/nixos";
     };
 
     # Enable tack
