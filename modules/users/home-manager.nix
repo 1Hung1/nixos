@@ -4,7 +4,7 @@
     {
       # Home Manager settings
       home-manager = {
-        useGlobalPkgs = true;
+        useGlobalPkgs = false;
         useUserPackages = true;
         extraSpecialArgs = { inherit inputs; };
         backupCommand = pkgs.writeShellScript "hm-backup" ''
