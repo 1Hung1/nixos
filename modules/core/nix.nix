@@ -9,7 +9,7 @@
           "pipe-operators"
         ];
         trusted-users = [
-          "${config.flake.meta.owner.system-name}"
+          config.flake.meta.owner.system-name
         ];
         auto-optimise-store = true;
 
