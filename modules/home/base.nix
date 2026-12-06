@@ -1,6 +1,10 @@
+{ config, ... }:
+let
+  inherit (config.flake.meta) stateVersion;
+in
 {
-  flake.modules.homeManager.base = { config, ... }: {
-    home.stateVersion = config.flake.meta.stateVersion;
+  flake.modules.homeManager.base = { ... }: {
+    home.stateVersion = stateVersion;
 
     # Let Home Manager manage itself when changes are applied
     programs.home-manager.enable = true;
