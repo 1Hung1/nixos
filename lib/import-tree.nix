@@ -1,3 +1,4 @@
+{ lib, ... }:
 let
   perform =
     {
@@ -61,11 +62,8 @@ let
       leaves =
         let
           nixFilter = andNot (hasInfix "/_") (hasSuffix ".nix");
-
           initialFilter = if initf != null then initf else nixFilter;
-
           pathFilter = compose (and filterf initialFilter) toString;
-
           otherFilter = and filterf (if initf != null then initf else (_: true));
 
           # Filter an explicit user supplied path:
@@ -104,58 +102,12 @@ let
     in
     result;
 
-  # ── utilities vendored from nixpkgs lib (behavior-identical, pure builtins) ──
-
-  # lib.lists.flatten
-  flatten = x: if builtins.isList x then builtins.concatMap flatten x else [ x ];
-
-  # lib.strings.removePrefix
-  removePrefix =
-    pre: s:
-    let
-      n = builtins.stringLength pre;
-    in
-    if builtins.substring 0 n s == pre then builtins.substring n (builtins.stringLength s - n) s else s;
-
-  # lib.strings.hasSuffix
-  hasSuffix =
-    suffix: content:
-    let
-      lenSuffix = builtins.stringLength suffix;
-      lenContent = builtins.stringLength content;
-    in
-    lenContent >= lenSuffix && builtins.substring (lenContent - lenSuffix) lenContent content == suffix;
-
-  # lib.strings.hasInfix — literal substring scan (no regex, so no escaping hazard)
-  hasInfix =
-    infix: content:
-    let
-      lenInfix = builtins.stringLength infix;
-      lenContent = builtins.stringLength content;
-      go =
-        i:
-        if i + lenInfix > lenContent then
-          false
-        else if builtins.substring i lenInfix content == infix then
-          true
-        else
-          go (i + 1);
-    in
-    go 0;
-
-  # lib.filesystem.listFilesRecursive
-  listDirFilesRecursive =
-    dir:
-    let
-      entries = builtins.readDir dir;
-    in
-    builtins.concatMap (
-      name:
-      if entries.${name} == "directory" then
-        listDirFilesRecursive (dir + "/${name}")
-      else
-        [ (dir + "/${name}") ]
-    ) (builtins.attrNames entries);
+  # ── nixpkgs lib (replaces vendored copies) ──
+  flatten = lib.lists.flatten;
+  removePrefix = lib.strings.removePrefix;
+  hasSuffix = lib.strings.hasSuffix;
+  hasInfix = lib.strings.hasInfix;
+  listDirFilesRecursive = lib.filesystem.listFilesRecursive;
 
   compose =
     g: f: x:
@@ -236,8 +188,8 @@ let
             addAPI = api: accAttr "api" (a: a // api);
 
             # Configuration updates (non-accumulating)
-            # withLib is retained as a no-op for backward compatibility: the tree
-            # reader no longer needs nixpkgs lib, so any passed lib is ignored.
+            # withLib is retained as a no-op for backward compatibility: lib is now
+            # passed directly to import-tree, so any passed lib is ignored.
             withLib = _lib: mergeAttrs { };
             initFilter = initf: mergeAttrs { inherit initf; };
             pipeTo = pipef: mergeAttrs { inherit pipef; };
@@ -257,7 +209,7 @@ let
             # returns the original empty state
             new = callable;
           };
-      };
+        };
     in
     initial (config: config);
 in
