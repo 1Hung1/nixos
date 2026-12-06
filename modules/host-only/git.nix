@@ -11,12 +11,12 @@ in
         user.email = email;
         credential.helper = [
           ""
-          "!${pkgs.writeShellScript "git-credential-github" ''
+          "!\${pkgs.writeShellScript "git-credential-github" ''
             if [ "$1" = get ]; then
-              printf 'username=${git-name}\\n'
+              printf 'username=\${git-name}\n'
               printf 'password='
-              tr -d '\\r\\n' < ${osConfig.age.secrets.github-token.path}
-              printf '\\n\\n'
+              tr -d '\r\n' < \${osConfig.age.secrets.github-token.path}
+              printf '\n\n'
             fi
           ''}"
         ];
