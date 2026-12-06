@@ -19,6 +19,7 @@ The repository separates reusable feature modules from host composition:
 | `.tack/pins.toml` | Declares flake inputs, URLs, follows, and Tack settings |
 | `.tack/pins.lock.json` | Generated lock data for the pinned inputs; update it with Tack |
 | `.tack/default.nix` | Generated Tack resolver used by `flake.nix`; don't edit by hand |
+| `modules/meta.nix` | Central metadata for the owner and system state version |
 | `hosts/common.nix` | Shared module composition used by the hosts |
 | `hosts/solstice/` | Solstice host definition and machine-specific configuration |
 | `hosts/helios/` | Helios host definition and machine-specific configuration (doesn't exist anymore, died on me) |
@@ -89,6 +90,18 @@ I normally use `nh os switch` from the repository.
 ## Using this configuration for your own host
 
 There is deliberately **no generic `normal` host or ready-made host template** in this repository. You are expected to create your own host configuration and select the modules that make sense for your hardware and setup. The existing `solstice` configuration are reference implementations, not templates to copy wholesale.
+
+Before creating or building your host, edit **[`modules/meta.nix`](modules/meta.nix)** to replace my personal metadata with your own:
+
+| Option | What to change it to |
+|---|---|
+| `flake.meta.owner.name` | Your real name; used for Git identity |
+| `flake.meta.owner.email` | Your Git commit email address |
+| `flake.meta.owner.git-name` | Your GitHub username; used by the GitHub credential helper |
+| `flake.meta.owner.system-name` | Your Linux username; used for user ownership, Nix trusted-user configuration, and the home-directory-based flake path |
+| `flake.meta.stateVersion` | The NixOS state version appropriate for your installation; do not blindly set this to the latest release |
+
+These values are centralized in `modules/meta.nix` so you don't have to hunt through the configuration for every occurrence of your username or Git identity. Search the rest of the repository for any remaining machine-specific values before using it.
 
 1. Create a directory under `hosts/<hostname>/`.
 2. Add a host Flake-parts module that defines `flake.nixosConfigurations.<hostname>`, composing `hosts/common.nix` with the modules you want. Use `hosts/solstice/host.nix` to understand the composition pattern, then adapt it rather than copying machine-specific settings blindly.
