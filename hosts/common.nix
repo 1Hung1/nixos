@@ -23,6 +23,6 @@
 
     # Home Manager and users
     home-manager
-    hung
+    users
   ];
 }

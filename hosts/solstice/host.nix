@@ -23,7 +23,7 @@ let
     hosts-secrets
     hosts-secureboot
     hosts-minimal-firmware
-    hung-password
+    user-password
 
     # Import host-specfic Home Manager modules
     {
