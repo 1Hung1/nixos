@@ -1,11 +1,10 @@
+{ config, ... }:
+let
+  inherit (config.flake.meta.owner) system-name;
+in
 {
   flake.modules.nixos.services-noc-greeter =
-    {
-      inputs,
-      pkgs,
-      config,
-      ...
-    }:
+    { inputs, pkgs, ... }:
     {
       imports = [ inputs.noc-greeter.nixosModules.default ];
       services.displayManager.noctalia-greeter = {
@@ -17,7 +16,7 @@
             path = pkgs.kdePackages.breeze;
           };
         };
-        passwordless-sync-users = [ "${config.flake.meta.owner.system-name}" ];
+        passwordless-sync-users = [ system-name ];
       };
     };
 }
