@@ -1,10 +1,6 @@
 {
   flake.modules.nixos.home-manager =
-    {
-      inputs,
-      pkgs,
-      ...
-    }:
+    { inputs, pkgs, ... }:
     {
       # Home Manager settings
       home-manager = {

@@ -1,10 +1,6 @@
 {
   flake.modules.homeManager.terminal =
-    {
-      config,
-      lib,
-      ...
-    }:
+    { config, lib, ... }:
     let
       # Pad the label before the separator; Nerd Font icons occupy one cell.
       key =

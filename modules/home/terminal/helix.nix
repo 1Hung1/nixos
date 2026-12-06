@@ -1,10 +1,6 @@
 {
   flake.modules.homeManager.terminal =
-    {
-      pkgs,
-      inputs,
-      ...
-    }:
+    { pkgs, inputs, ... }:
     {
       programs = {
         helix = {

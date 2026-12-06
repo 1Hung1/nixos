@@ -1,10 +1,6 @@
 {
   flake.modules.nixos.programs-desktop =
-    {
-      inputs,
-      pkgs,
-      ...
-    }:
+    { inputs, pkgs, ... }:
     {
       # Import needed stuff
       imports = [
