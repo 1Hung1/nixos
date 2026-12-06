@@ -1,9 +1,13 @@
+{ config, ... }:
+let
+  inherit (config.flake.meta.owner) system-name;
+in
 {
-  flake.modules.nixos.hosts-secrets = { config, ... }: {
+  flake.modules.nixos.hosts-secrets = { ... }: {
     # Github token secret
     age.secrets.github-token = {
       file = ../../secrets/github-token.age;
-      owner = "${config.flake.meta.owner.system-name}";
+      owner = system-name;
       mode = "0400";
     };
 
