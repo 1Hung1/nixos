@@ -7,6 +7,7 @@
     "helix": "github:helix-editor/helix",
     "home-manager": "github:nix-community/home-manager",
     "lanzaboote": "github:nix-community/lanzaboote",
+    "luciole": "github:noctalia-dev/luciole/cachix",
     "nix-flatpak": "github:gmodena/nix-flatpak",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
@@ -75,6 +76,15 @@
     "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
     "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
     "lastModified": 1794657966,
+    "public": true
+  },
+  "luciole": {
+    "type": "github",
+    "owner": "noctalia-dev",
+    "repo": "luciole",
+    "rev": "ae974b98f667d22dfe687f9f1e1eebd67d90e3a6",
+    "narHash": "sha256-idGpYztYlBHLFvRak6YOLez4c3+036441LWFjAj3fC8=",
+    "lastModified": 1796618435,
     "public": true
   },
   "nix-flatpak": {
