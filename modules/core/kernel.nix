@@ -1,8 +1,8 @@
 {
   flake.modules.nixos.boot = { pkgs, ... }: {
     boot = {
-      # Use CachyOS latest kernel and set kernel cmdline
-      kernelPackages = pkgs.linuxPackages_cachyos;
+      # Use latest kernel and set kernel cmdline
+      kernelPackages = pkgs.linuxPackages_latest;
       kernelParams = [
         "loglevel=4"
         "udev.log-priority=4"

@@ -1,7 +1,6 @@
 {
   "$declared": {
     "agenix": "github:ryantm/agenix",
-    "chaotic-nyx": "github:chaotic-cx/nyx/nyxpkgs-unstable",
     "cressida": "github:Ly-sec/Cressida",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
@@ -22,15 +21,6 @@
     "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
     "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
     "lastModified": 1795823210,
-    "public": true
-  },
-  "chaotic-nyx": {
-    "type": "github",
-    "owner": "chaotic-cx",
-    "repo": "nyx",
-    "rev": "02a2808eaaf3c2c57bd9735a37edab17d1e001cd",
-    "narHash": "sha256-E2sry2tQ36NKNJRw9ggH866TuDv3V/ueMsF51C4Tf98=",
-    "lastModified": 1796563011,
     "public": true
   },
   "cressida": {
