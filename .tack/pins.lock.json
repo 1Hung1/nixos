@@ -82,9 +82,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "ae974b98f667d22dfe687f9f1e1eebd67d90e3a6",
-    "narHash": "sha256-idGpYztYlBHLFvRak6YOLez4c3+036441LWFjAj3fC8=",
-    "lastModified": 1796618435,
+    "rev": "4399c6ca297478292e8ce2de66490bdfb1195f11",
+    "narHash": "sha256-YUAyY402e7BPijIbRventHb/jzKlikEGnNptJ/aCE0U=",
+    "lastModified": 1796698638,
     "public": true
   },
   "nix-flatpak": {
@@ -118,18 +118,18 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "6025fe656ae5252df03e668aa072f4f1b9a13b5c",
-    "narHash": "sha256-bnb2z6BLFjnlg7gnnVTHKgpLlskL84uEVk//5+IFAVk=",
-    "lastModified": 1796582216,
+    "rev": "5c5a024e5423ed9a8d835083e898cf37859228e7",
+    "narHash": "sha256-2GZfxFGpKa/LqCSa1mH16KLfFV7WVsHqAs0Ke/3r+Rk=",
+    "lastModified": 1796690153,
     "public": true
   },
   "qtengine": {
     "type": "github",
     "owner": "kossLAN",
     "repo": "qtengine",
-    "rev": "df169d5cd3fa66f8239b76f6c8de811b1f831940",
-    "narHash": "sha256-qITtV7EBgBOL59l9XvFQUUPBUnoGx0R1x8wvdPOtUC4=",
-    "lastModified": 1793242847,
+    "rev": "6b54ba521e96867fdf6af291d7cf5aaa2082c251",
+    "narHash": "sha256-xEZ/AGN0ztHy5WvniwXbdJoQTh14Sdy3cE4H6zPuMQ4=",
+    "lastModified": 1796654683,
     "public": true
   },
   "rust-overlay": {
@@ -144,9 +144,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "d8be2f4bf738a76b106488661d51af7b0291bde3",
-    "narHash": "sha256-yNs7eC8x8/JaOmlRSVY0gEnifVLTF1kh3l6CztssGSw=",
-    "lastModified": 1796610445,
+    "rev": "d5fc565382eb437c07d86ed480e35c458857bea2",
+    "narHash": "sha256-FlfX4BNhaoYjbDysQX7e1Mx3g1A9Dk2ypfoTQwVkimc=",
+    "lastModified": 1796698709,
     "public": true
   }
 }
