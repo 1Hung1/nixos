@@ -1,13 +1,5 @@
-{ config, ... }:
 {
-  flake.modules.nixos.hosts-secrets = { ... }: {
-    # Github token secret
-    age.secrets.github-token = {
-      file = ../../secrets/github-token.age;
-      owner = config.flake.meta.owner.system-name;
-      mode = "0400";
-    };
-
+  flake.modules.nixos.hosts-secrets = {
     # Password secret
     age.secrets.login-password-hash = {
       file = ../../secrets/login-password-hash.age;
