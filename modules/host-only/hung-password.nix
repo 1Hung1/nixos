@@ -4,7 +4,6 @@ let
 in
 {
   flake.modules.nixos.user-password = { config, ... }: {
-    users.users.${system-name}.hashedPasswordFile =
-      config.age.secrets.login-password-hash.path;
+    users.users.${system-name}.hashedPasswordFile = config.age.secrets.login-password-hash.path;
   };
 }

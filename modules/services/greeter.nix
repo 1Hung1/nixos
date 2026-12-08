@@ -1,7 +1,4 @@
 { config, ... }:
-let
-  inherit (config.flake.meta.owner) system-name;
-in
 {
   flake.modules.nixos.services-noc-greeter =
     { inputs, pkgs, ... }:
@@ -16,7 +13,7 @@ in
             path = pkgs.kdePackages.breeze;
           };
         };
-        passwordless-sync-users = [ system-name ];
+        passwordless-sync-users = [ config.flake.meta.owner.system-name ];
       };
     };
 }
