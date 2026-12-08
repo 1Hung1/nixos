@@ -9,10 +9,17 @@
       fastfetch
     ];
     programs.zsh.enable = true;
+
+    # Disable documentation
     documentation = {
       nixos.enable = false;
       enable = false;
+    };
 
+    # Enable nix-ld
+    programs.nix-ld = {
+      enable = true;
+      packages = with pkgs; [ stdenv.cc.cc.lib ];
     };
   };
 }
