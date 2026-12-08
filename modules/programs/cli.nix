@@ -9,5 +9,10 @@
       fastfetch
     ];
     programs.zsh.enable = true;
+    documentation = {
+      nixos.enable = false;
+      enable = false;
+
+    };
   };
 }
