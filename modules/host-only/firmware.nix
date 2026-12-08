@@ -28,10 +28,8 @@
     {
       hardware.enableRedistributableFirmware = false;
       hardware.wirelessRegulatoryDatabase = true;
-
       hardware.firmware = [
         minimalLinuxFirmware
-        pkgs.sof-firmware
       ];
     };
 }
