@@ -1,4 +1,22 @@
 {
+  lib,
+  ...
+}:
+let
+  mkWorkspaceControls = lib.mergeAttrsList (
+    map (
+      n:
+      let
+        num = toString n;
+      in
+      {
+        "Mod+${num}" = "workspace-switch --index ${num}";
+        "Mod+Shift+${num}" = "window-move-to-workspace --index ${num}";
+      }
+    ) (lib.range 1 9)
+  );
+in
+{
   flake.modules.homeManager.desktop = { inputs, ... }: {
     # Import umbriel Home Manager module
     imports = [ inputs.umbriel.homeModules.default ];
@@ -87,22 +105,11 @@
           "Mod+O" = "overview-toggle";
           "Mod+V" = "spawn noctalia msg panel-toggle clipboard";
 
-          # Workspaces keybinds
-          "Mod+1" = "workspace-switch 1";
-          "Mod+2" = "workspace-switch 2";
-          "Mod+3" = "workspace-switch 3";
-          "Mod+4" = "workspace-switch 4";
-          "Mod+5" = "workspace-switch 5";
-          "Mod+Shift+1" = "window-move-to-workspace 1";
-          "Mod+Shift+2" = "window-move-to-workspace 2";
-          "Mod+Shift+3" = "window-move-to-workspace 3";
-          "Mod+Shift+4" = "window-move-to-workspace 4";
-          "Mod+Shift+5" = "window-move-to-workspace 5";
-
           # Screenshots
           "Print" = "spawn noctalia msg screenshot-region";
           "Mod+Print" = "spawn noctalia msg screenshot-region --annotate";
-        };
+        }
+        // mkWorkspaceControls;
 
         # Layout settings
         layout = {

@@ -9,26 +9,12 @@
             hdr = "auto";
             direct_scanout = true;
             workspace_axis = "horizontal";
-            workspaces = [
-              "1"
-              "2"
-              "3"
-              "4"
-              "5"
-            ];
           };
           HDMI-A-1 = {
             scale = 2;
             hdr = "on";
             direct_scanout = true;
             workspace_axis = "horizontal";
-            workspaces = [
-              "1"
-              "2"
-              "3"
-              "4"
-              "5"
-            ];
           };
         };
         events = {
