@@ -2,7 +2,7 @@
 {
   flake.modules.nixos.hosts-virt = { ... }: {
     # Add our user to libvirtd group
-    users.groups.libvirtd = [ config.flake.meta.owner.system-name ];
+    users.groups.libvirtd.members = [ config.flake.meta.owner.system-name ];
 
     # Enable libvirtd and virt-manager
     virtualisation.libvirtd = {
