@@ -19,7 +19,7 @@
     # Enable nix-ld
     programs.nix-ld = {
       enable = true;
-      packages = with pkgs; [ stdenv.cc.cc.lib ];
+      libraries = with pkgs; [ stdenv.cc.cc.lib ];
     };
   };
 }
