@@ -55,6 +55,9 @@ url = "nix-community:lanzaboote"
 [inputs.luciole]
 url = "noctalia:luciole/cachix"
 
+[inputs.handwrite-input]
+url = "git+https://gitea.edley.me/petere/handwrite-input.git"
+
 [tack]
 recomposable = true
 type = "flake"

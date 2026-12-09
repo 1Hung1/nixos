@@ -3,6 +3,7 @@
     "agenix": "github:ryantm/agenix",
     "cressida": "github:Ly-sec/Cressida",
     "flake-parts": "github:hercules-ci/flake-parts",
+    "handwrite-input": "git+https://gitea.edley.me/petere/handwrite-input.git",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "helix": "github:helix-editor/helix",
     "home-manager": "github:nix-community/home-manager",
@@ -41,6 +42,14 @@
     "narHash": "sha256-Ljl9I/IJyDOIfWQtXod8f81JnDgc4HoveQrobekrtX4=",
     "lastModified": 1796169493,
     "public": true
+  },
+  "handwrite-input": {
+    "type": "git",
+    "url": "https://gitea.edley.me/petere/handwrite-input.git",
+    "ref": "HEAD",
+    "rev": "13e2c4eca9537a9d20f737e48257263a21faf955",
+    "narHash": "sha256-dZRH13nLbqlOErzLZJ36q2tzCUAPly+tt9bYxHeNCUo=",
+    "lastModified": 1791299926
   },
   "helium": {
     "type": "github",

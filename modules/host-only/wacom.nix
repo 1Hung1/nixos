@@ -1,37 +1,48 @@
 {
-  flake.modules.nixos.hosts-wacom = { pkgs, config, ... }: {
-    # Enable x11 displaylink driver
-    services.xserver.videoDrivers = [
-      "displaylink"
-      "modesetting"
-    ];
+  flake.modules.nixos.hosts-wacom =
+    {
+      pkgs,
+      config,
+      inputs,
+      ...
+    }:
+    {
+      # Enable x11 displaylink driver
+      services.xserver.videoDrivers = [
+        "displaylink"
+        "modesetting"
+      ];
 
-    # Install and enable displaylink packages
-    hardware.graphics.extraPackages = [ pkgs.displaylink ];
-    environment.systemPackages = [ pkgs.displaylink ];
+      # Install and enable displaylink packages
+      hardware.graphics.extraPackages = [ pkgs.displaylink ];
+      environment.systemPackages = [ pkgs.displaylink ];
 
-    # Setup boot stuff
-    boot = {
-      extraModulePackages = [ config.boot.kernelPackages.evdi ];
-      initrd.kernelModules = [ "evdi" ];
-    };
-
-    # Enable displaylink service
-    systemd.services.displaylink-server = {
-      enable = true;
-      requires = [ "systemd-udevd.service" ];
-      after = [ "systemd-udevd.service" ];
-      wantedBy = [ "multi-user.target" ];
-      serviceConfig = {
-        Type = "simple";
-        ExecStart = "${pkgs.displaylink}/bin/DisplayLinkManager";
-        User = "root";
-        Group = "root";
-        Restart = "on-failure";
-        RestartSec = 5;
+      # Setup boot stuff
+      boot = {
+        extraModulePackages = [ config.boot.kernelPackages.evdi ];
+        initrd.kernelModules = [ "evdi" ];
       };
+
+      # Enable displaylink service
+      systemd.services.displaylink-server = {
+        enable = true;
+        requires = [ "systemd-udevd.service" ];
+        after = [ "systemd-udevd.service" ];
+        wantedBy = [ "multi-user.target" ];
+        serviceConfig = {
+          Type = "simple";
+          ExecStart = "${pkgs.displaylink}/bin/DisplayLinkManager";
+          User = "root";
+          Group = "root";
+          Restart = "on-failure";
+          RestartSec = 5;
+        };
+      };
+
+      # Enable turning handwriting into text
+      imports = [ inputs.handwrite-input.nixosModules.handwrite-input ];
+      services.handwrite-input.enable = true;
     };
-  };
   # Setup Home Manager side
   flake.modules.homeManager.hosts-wacom = {
     programs.umbriel.settings.input.tablet = {
