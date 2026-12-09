@@ -19,8 +19,6 @@ let
     solstice
     hosts-protonvpn
     hosts-openssh
-    hosts-rustdesk
-    hosts-virt
     hosts-secrets
     hosts-secureboot
     hosts-minimal-firmware
