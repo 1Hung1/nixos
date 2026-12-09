@@ -50,9 +50,6 @@
         direct_scanout = true;
         workspace_axis = "horizontal";
       };
-      keybinds = {
-        "Mod+R" = "spawn handwrite-input-client toggle";
-      };
     };
   };
 }
