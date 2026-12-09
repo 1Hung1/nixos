@@ -45,9 +45,14 @@
     };
   # Setup Home Manager side
   flake.modules.homeManager.hosts-wacom = {
-    programs.umbriel.settings.input.tablet = {
-      enabled = true;
-      map_to_output = "DVI-I-1";
+    programs.umbriel.settings = {
+      input.tablet = {
+        enabled = true;
+        map_to_output = "DVI-I-1";
+      };
+      keybinds = {
+        "Mod+R" = "spawn handwrite-input-client toggle";
+      };
     };
   };
 }
