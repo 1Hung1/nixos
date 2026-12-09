@@ -19,6 +19,8 @@ let
     solstice
     hosts-protonvpn
     hosts-openssh
+    # hosts-tablet
+    hosts-wacom
     hosts-secrets
     hosts-secureboot
     hosts-minimal-firmware
@@ -29,6 +31,7 @@ let
       home-manager.users.hung.imports = with config.flake.modules.homeManager; [
         solstice
         hosts-git
+        hosts-wacom
         programs-cressida
       ];
     }
