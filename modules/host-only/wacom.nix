@@ -1,15 +1,6 @@
-{ config, ... }:
-let
-  system-name = config.flake.meta.owner.system-name;
-in
 {
   flake.modules.nixos.hosts-wacom =
-    {
-      pkgs,
-      config,
-      inputs,
-      ...
-    }:
+    { pkgs, config, ... }:
     {
       # Enable x11 displaylink driver
       services.xserver.videoDrivers = [
@@ -42,11 +33,6 @@ in
           RestartSec = 5;
         };
       };
-
-      # Enable turning handwriting into text
-      imports = [ inputs.handwrite-input.nixosModules.handwrite-input ];
-      services.handwrite-input.enable = true;
-      services.handwrite-input.users = [ system-name ];
     };
   # Setup Home Manager side
   flake.modules.homeManager.hosts-wacom = {
