@@ -41,6 +41,15 @@
         enabled = true;
         map_to_output = "DVI-I-1";
       };
+      output."DVI-A-1" = {
+        scale = 1;
+        position = [
+          0
+          1080
+        ];
+        direct_scanout = true;
+        workspace_axis = "horizontal";
+      };
       keybinds = {
         "Mod+R" = "spawn handwrite-input-client toggle";
       };

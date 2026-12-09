@@ -4,15 +4,23 @@
       enable = true;
       settings = {
         output = {
-          eDP-1 = {
+          "eDP-1" = {
             scale = 1;
             hdr = "auto";
+            position = [
+              0
+              0
+            ];
             direct_scanout = true;
             workspace_axis = "horizontal";
           };
-          HDMI-A-1 = {
+          "HDMI-A-1" = {
             scale = 2;
             hdr = "on";
+            position = [
+              0
+              (-1080)
+            ];
             direct_scanout = true;
             workspace_axis = "horizontal";
           };
