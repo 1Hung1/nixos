@@ -10,8 +10,8 @@
             users = [ config.flake.meta.owner.system-name ];
             keepEnv = true;
             setEnv = [
-              "$WAYLAND_DISPLAY"
-              "$DISPLAY"
+              "WAYLAND_DISPLAY"
+              "DISPLAY"
             ];
             persist = true;
           }
