@@ -1,7 +1,4 @@
-{
-  lib,
-  ...
-}:
+{ lib, ... }:
 let
   mkWorkspaceControls = lib.mergeAttrsList (
     map (

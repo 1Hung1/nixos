@@ -1,6 +1,6 @@
 { config, ... }:
 {
-  flake.modules.nixos.nix = { ... }: {
+  flake.modules.nixos.nix = {
     # Set Nix settings
     nix = {
       settings = {

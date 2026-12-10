@@ -1,10 +1,6 @@
 {
   flake.modules.nixos.solstice =
-    {
-      modulesPath,
-      pkgs,
-      ...
-    }:
+    { modulesPath, pkgs, ... }:
     {
       imports = [ (modulesPath + "/installer/scan/not-detected.nix") ];
 
