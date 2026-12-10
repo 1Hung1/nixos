@@ -15,11 +15,5 @@
       nixos.enable = false;
       enable = false;
     };
-
-    # Enable appimage-run for AppImage support
-    programs.appimage = {
-      enable = true;
-      binfmt = true;
-    };
   };
 }
