@@ -18,6 +18,7 @@
     # Programs
     programs-desktop
     programs-cli
+    programs-doas
     programs-nix-ld
     programs-qtengine
     programs-font
