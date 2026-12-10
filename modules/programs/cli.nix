@@ -21,5 +21,11 @@
       enable = true;
       libraries = with pkgs; [ stdenv.cc.cc.lib ];
     };
+
+    # Enable appimage-run for AppImage support
+    programs.appimage = {
+      enable = true;
+      binfmt = true;
+    };
   };
 }
