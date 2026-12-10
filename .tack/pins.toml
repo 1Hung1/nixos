@@ -31,6 +31,13 @@ exclude_follow = ["nixpkgs"]
 url = "noctalia:noctalia-greeter/cachix"
 exclude_follow = ["nixpkgs"]
 
+[inputs.luciole]
+url = "noctalia:luciole/cachix"
+exclude_follow = ["nixpkgs"]
+
+[inputs.cressida]
+url = "gh:Ly-sec/Cressida"
+
 [inputs.qtengine]
 url = "gh:kossLAN/qtengine"
 
@@ -46,14 +53,8 @@ url = "gh:helix-editor/helix"
 [inputs.nix-flatpak]
 url = "gh:gmodena/nix-flatpak"
 
-[inputs.cressida]
-url = "gh:Ly-sec/Cressida"
-
 [inputs.lanzaboote]
 url = "nix-community:lanzaboote"
-
-[inputs.luciole]
-url = "noctalia:luciole/cachix"
 
 [tack]
 recomposable = true
