@@ -46,9 +46,9 @@
     "type": "github",
     "owner": "schembriaiden",
     "repo": "helium-browser-nix-flake",
-    "rev": "77fc1936850b4cf2f10275bbbbe237b445e32d55",
-    "narHash": "sha256-LoAUS+cHY3js9oXsEUY6C105Ky+uSOu+XAWAL8lo+Hc=",
-    "lastModified": 1796469794,
+    "rev": "28e01859bf744ddbd66e80b03be82f78bf15ba15",
+    "narHash": "sha256-kDQddzlGmYluEMnZWSBOvjBTwKB/V3yZ2vifV20OdhE=",
+    "lastModified": 1796894905,
     "public": true
   },
   "helix": {
