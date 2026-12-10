@@ -5,7 +5,6 @@
     users.users.${config.flake.meta.owner.system-name} = {
       isNormalUser = true;
       extraGroups = [
-        "wheel"
         "render"
         "video"
         "audio"
