@@ -16,20 +16,6 @@
       enable = false;
     };
 
-    # Enable nix-ld
-    programs.nix-ld = {
-      enable = true;
-      libraries = with pkgs; [
-        stdenv.cc.cc.lib
-        wayland
-        mesa
-        vulkan-loader
-        alsa-lib
-        libxkbcommon
-        libpulseaudio
-      ];
-    };
-
     # Enable appimage-run for AppImage support
     programs.appimage = {
       enable = true;
