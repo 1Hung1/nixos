@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.hosts-minimal-firmware =
+  flake.modules.nixos.solstice =
     { pkgs, ... }:
     let
       minimalLinuxFirmware = pkgs.runCommand "linux-firmware-minimal" { } ''
