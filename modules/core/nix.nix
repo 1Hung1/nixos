@@ -9,9 +9,7 @@
           "flakes"
           "pipe-operators"
         ];
-        trusted-users = [
-          config.flake.meta.owner.system-name
-        ];
+        trusted-users = [ config.flake.meta.owner.system-name ];
         auto-optimise-store = true;
 
         # Noctalia & Umbriel binary caches setup

@@ -5,7 +5,7 @@
     networking.useNetworkd = true;
     networking.wireless.iwd.enable = true;
     networking.wireless.iwd.settings.General.EnableNetworkConfiguration = false;
-    networking.firewall.enable = lib.mkDefault true;
+    networking.firewall.enable = true;
     networking.hostName = lib.mkDefault "nixos-temp-name"; # change to your nixosConfiguration name
 
     # DNS configuration

@@ -8,7 +8,6 @@
         systemdTarget = "graphical-session.target";
       };
     };
-
     xdg.configFile."foot/foot.ini".text = ''
       include=~/.config/foot/themes/noctalia
 

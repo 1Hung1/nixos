@@ -1,7 +1,7 @@
 { config, ... }:
 {
   flake.modules.homeManager.hosts-git = {
-    # Enable and setup git
+    # set git host-only settings
     programs.git = {
       settings = {
         user.name = config.flake.meta.owner.git-name;

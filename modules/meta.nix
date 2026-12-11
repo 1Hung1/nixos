@@ -1,8 +1,6 @@
 { lib, ... }:
 {
-  options.flake.meta = lib.mkOption {
-    type = lib.types.anything;
-  };
+  options.flake.meta = lib.mkOption { type = lib.types.anything; };
 
   config = {
     flake = {

@@ -1,15 +1,9 @@
-{
-  config,
-  inputs,
-  ...
-}:
+{ config, inputs, ... }:
 let
   baseModules = [
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
-    {
-      system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null;
-    }
+    { system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null; }
   ];
   hostModules = with config.flake.modules.nixos; [
     # Import normal/common modules
@@ -39,9 +33,7 @@ in
   flake.nixosConfigurations.solstice = inputs.nixpkgs.lib.nixosSystem {
     system = "x86_64-linux";
 
-    specialArgs = {
-      inherit inputs;
-    };
+    specialArgs = { inherit inputs; };
 
     modules = baseModules ++ hostModules;
   };

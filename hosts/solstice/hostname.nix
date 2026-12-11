@@ -1,6 +1,3 @@
 {
-  flake.modules.nixos.solstice = {
-    # Set hostname
-    networking.hostName = "solstice";
-  };
+  flake.modules.nixos.solstice.networking.hostName = "solstice";
 }
