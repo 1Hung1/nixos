@@ -1,14 +1,12 @@
 {
   flake.modules.nixos.services-main = {
-    # Enable power management daemons
+    # Enable services
     services.power-profiles-daemon.enable = true;
     services.upower.enable = true;
+    services.fprintd.enable = true;
 
     # Disable stuff i don't use
-    services.fprintd.enable = false;
     services.printing.enable = false;
-
-    # Other stuff
     services.speechd.enable = false;
   };
 }
