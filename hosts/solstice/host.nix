@@ -15,7 +15,6 @@ let
     hosts-openssh
     hosts-secrets
     hosts-secureboot
-    hosts-minimal-firmware
     user-password
 
     # Import host-specfic Home Manager modules
