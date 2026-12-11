@@ -32,7 +32,7 @@ let
         solstice
         hosts-git
         hosts-wacom
-        programs-cressida
+        host-programs
       ];
     }
   ];

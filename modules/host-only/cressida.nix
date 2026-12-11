@@ -1,5 +1,8 @@
 {
-  flake.modules.homeManager.programs-cressida = { inputs, pkgs, ... }: {
-    home.packages = [ inputs.cressida.packages.${pkgs.stdenv.hostPlatform.system}.default ];
+  flake.modules.homeManager.host-programs = { inputs, pkgs, ... }: {
+    home.packages = with pkgs; [
+      inputs.cressida.packages.${pkgs.stdenv.hostPlatform.system}.default
+      bitwarden-desktop
+    ];
   };
 }
