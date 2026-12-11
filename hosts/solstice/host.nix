@@ -19,8 +19,6 @@ let
     solstice
     hosts-protonvpn
     hosts-openssh
-    # hosts-tablet
-    hosts-wacom
     hosts-secrets
     hosts-secureboot
     hosts-minimal-firmware
