@@ -5,10 +5,10 @@
       vpnToggle = pkgs.writeShellScriptBin "vpn" ''
         case "$1" in
           up|on)
-            sudo networkctl up wg0 && echo "Proton VPN: ON"
+            doas networkctl up wg0 && echo "Proton VPN: ON"
             ;;
           down|off)
-            sudo networkctl down wg0 && echo "Proton VPN: OFF"
+            doas networkctl down wg0 && echo "Proton VPN: OFF"
             ;;
           status)
             networkctl status wg0
@@ -16,9 +16,9 @@
           *)
             # Toggle automatically if no argument is passed
             if ip link show wg0 | grep -q "UP"; then
-              sudo networkctl down wg0 && echo "Proton VPN: OFF"
+              doas networkctl down wg0 && echo "Proton VPN: OFF"
             else
-              sudo networkctl up wg0 && echo "Proton VPN: ON"
+              doas networkctl up wg0 && echo "Proton VPN: ON"
             fi
             ;;
         esac
