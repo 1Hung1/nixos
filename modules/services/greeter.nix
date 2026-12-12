@@ -13,5 +13,6 @@
       };
       passwordless-sync-users = [ config.flake.meta.owner.system-name ];
     };
+    security.pam.services.noctalia-greeter.oo7.enable = true;
   };
 }

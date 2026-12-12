@@ -18,7 +18,6 @@
 
     # Enable oo7-daemon for a keyring daemon
     services.oo7.enable = true;
-    security.pam.services.ly.oo7.enable = true;
 
     # Enable needed desktop programs
     environment.systemPackages = with pkgs; [
