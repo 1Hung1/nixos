@@ -54,9 +54,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
-    "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
-    "lastModified": 1796790674,
+    "rev": "0b24159c6be524bdfa9f757e679c3d3f35cae85e",
+    "narHash": "sha256-BAeblF1vhRSieACIPO/f7nRQf3Sg+SjUnzUfTohkbkg=",
+    "lastModified": 1797038586,
     "public": true
   },
   "lanzaboote": {
@@ -72,9 +72,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "d31f69208459dafa4e921aacb543696e76758ee3",
-    "narHash": "sha256-HTDI199/UnA2goIOc7gRn+lRF7tP6t3328NLFbu5GWc=",
-    "lastModified": 1797034305,
+    "rev": "972152c63acc86cd9740c56163d1a554041e997b",
+    "narHash": "sha256-3CsV25DHasJeZsvnE4Xl+n0LNUEwKf6UqNFdrLyoKwA=",
+    "lastModified": 1797084519,
     "public": true
   },
   "nix-flatpak": {
@@ -134,9 +134,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "895945363ede16d7acd6874180a924e3c9a7f746",
-    "narHash": "sha256-O9WNB2wcMgtt6jYrRk02wNN1UUo97mkB9aXvwQe8qho=",
-    "lastModified": 1797021747,
+    "rev": "ae24886b16f506cc4c6f4a7983d65e26105c9f3d",
+    "narHash": "sha256-Vo7EPxjEOyklqShMLQNAeqvixTrFlSNRoXUxuTvCWkM=",
+    "lastModified": 1797038186,
     "public": true
   }
 }
