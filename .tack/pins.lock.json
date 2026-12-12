@@ -1,7 +1,6 @@
 {
   "$declared": {
     "agenix": "github:ryantm/agenix",
-    "cressida": "github:Ly-sec/Cressida",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "helix": "github:helix-editor/helix",
@@ -22,15 +21,6 @@
     "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
     "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
     "lastModified": 1795823210,
-    "public": true
-  },
-  "cressida": {
-    "type": "github",
-    "owner": "Ly-sec",
-    "repo": "Cressida",
-    "rev": "36209464e1e33c5546fb634abdbe9d370ea31c99",
-    "narHash": "sha256-eWcC72s1w2+KCHGxcl6toKlGRRTdpM+O3DYZRfrAS6w=",
-    "lastModified": 1797029181,
     "public": true
   },
   "flake-parts": {

@@ -35,9 +35,6 @@ exclude_follow = ["nixpkgs"]
 url = "noctalia:luciole/cachix"
 exclude_follow = ["nixpkgs"]
 
-[inputs.cressida]
-url = "gh:Ly-sec/Cressida"
-
 [inputs.qtengine]
 url = "gh:kossLAN/qtengine"
 
