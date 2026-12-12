@@ -68,7 +68,7 @@
           mode = "dark";
           shell_mode = "dark";
           source = "wallpaper";
-          wallpaper_scheme = "vibrant";
+          wallpaper_scheme = "m3-tonal-spot";
           templates = {
             builtin_ids = [
               "foot"
