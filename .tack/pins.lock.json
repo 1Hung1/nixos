@@ -28,9 +28,9 @@
     "type": "github",
     "owner": "1Hung1",
     "repo": "discord-phoenix-nix",
-    "rev": "75181d9854d9243c207762b92e299307ae4495c8",
-    "narHash": "sha256-5eq/KrJ+FC2kJuyNTeXl4wLl6BN9AJU+AmXic/RifPE=",
-    "lastModified": 1797156999,
+    "rev": "1bdc8e16a62ea2fc00266bebccfc0565e932f221",
+    "narHash": "sha256-78O9UJ4lINgO9Ga8sTLgQi/XbPpB5PQmnQH1qI2k2wA=",
+    "lastModified": 1797165868,
     "public": true
   },
   "flake-parts": {

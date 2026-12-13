@@ -3,7 +3,6 @@ let
   baseModules = [
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
-    inputs.discord-phoenix-nix.flakeModules.default
     { system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null; }
   ];
   hostModules = with config.flake.modules.nixos; [
@@ -23,6 +22,7 @@ let
       home-manager.users.hung.imports = with config.flake.modules.homeManager; [
         solstice
         hosts-git
+        hosts-discord
       ];
     }
   ];
