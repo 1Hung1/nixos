@@ -1,6 +1,7 @@
 {
   "$declared": {
     "agenix": "github:ryantm/agenix",
+    "discord-phoenix-nix": "github:1Hung1/discord-phoenix-nix",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "helix": "github:helix-editor/helix",
@@ -21,6 +22,15 @@
     "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
     "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
     "lastModified": 1795823210,
+    "public": true
+  },
+  "discord-phoenix-nix": {
+    "type": "github",
+    "owner": "1Hung1",
+    "repo": "discord-phoenix-nix",
+    "rev": "75181d9854d9243c207762b92e299307ae4495c8",
+    "narHash": "sha256-5eq/KrJ+FC2kJuyNTeXl4wLl6BN9AJU+AmXic/RifPE=",
+    "lastModified": 1797156999,
     "public": true
   },
   "flake-parts": {

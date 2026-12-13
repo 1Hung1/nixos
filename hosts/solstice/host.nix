@@ -3,6 +3,7 @@ let
   baseModules = [
     inputs.home-manager.nixosModules.home-manager
     inputs.agenix.nixosModules.default
+    inputs.discord-phoenix-nix.flakeModules.default
     { system.configurationRevision = inputs.self.rev or inputs.self.dirtyRev or null; }
   ];
   hostModules = with config.flake.modules.nixos; [

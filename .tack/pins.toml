@@ -53,6 +53,9 @@ url = "gh:gmodena/nix-flatpak"
 [inputs.lanzaboote]
 url = "nix-community:lanzaboote"
 
+[inputs.discord-phoenix-nix]
+url = "gh:1Hung1/discord-phoenix-nix"
+
 [tack]
 recomposable = true
 type = "flake"
