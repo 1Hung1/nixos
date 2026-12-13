@@ -21,6 +21,12 @@
         enable = true;
         pkiBundle = "/var/lib/sbctl";
         configurationLimit = 4;
+        autoGenerateKeys.enable = true;
+        autoEnrollKeys = {
+          enable = true;
+          ncludeFirmwareBuiltinKeys = true;
+          autoReboot = true;
+        };
 
         # Setup measured boot
         measuredBoot = {
