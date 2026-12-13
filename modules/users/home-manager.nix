@@ -1,3 +1,4 @@
+{ config, ... }:
 {
   flake.modules.nixos.home-manager = { inputs, pkgs, ... }: {
     # Home Manager settings
@@ -14,6 +15,12 @@
 
         mv -- "$target" "$backup"
       '';
+      sharedModules = with config.flake.modules.homeManager; [
+        base
+        desktop
+        terminal
+        user-dirs
+      ];
     };
   };
 }

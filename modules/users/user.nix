@@ -13,12 +13,5 @@
       shell = pkgs.zsh;
       # Make sure to run passwd to set a password
     };
-    home-manager.users.${config.flake.meta.owner.system-name}.imports =
-      with config.flake.modules.homeManager; [
-        base
-        desktop
-        terminal
-        user-dirs
-      ];
   };
 }
