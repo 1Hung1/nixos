@@ -90,7 +90,7 @@
             {
               name = "nix";
               auto-format = true;
-              formatter.command = "${pkgs.nixpkgs-rs}/bin/nixfmt";
+              formatter.command = "${pkgs.nixfmt-rs}/bin/nixfmt";
             }
           ];
         };
