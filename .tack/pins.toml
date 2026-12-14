@@ -53,8 +53,8 @@ url = "gh:gmodena/nix-flatpak"
 [inputs.lanzaboote]
 url = "nix-community:lanzaboote"
 
-[inputs.discord-phoenix-nix]
-url = "gh:1Hung1/discord-phoenix-nix"
+[inputs.nixcord]
+url = "gh:4evy/nixcord"
 
 [tack]
 recomposable = true

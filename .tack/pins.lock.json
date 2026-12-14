@@ -1,7 +1,6 @@
 {
   "$declared": {
     "agenix": "github:ryantm/agenix",
-    "discord-phoenix-nix": "github:1Hung1/discord-phoenix-nix",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "helix": "github:helix-editor/helix",
@@ -9,6 +8,7 @@
     "lanzaboote": "github:nix-community/lanzaboote",
     "luciole": "github:noctalia-dev/luciole/cachix",
     "nix-flatpak": "github:gmodena/nix-flatpak",
+    "nixcord": "github:4evy/nixcord",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
     "noc-greeter": "github:noctalia-dev/noctalia-greeter/cachix",
     "noctalia": "github:noctalia-dev/noctalia/cachix",
@@ -22,15 +22,6 @@
     "rev": "60b6a60f2503f93d131b74c2f7f8600dc6ffbb28",
     "narHash": "sha256-yPlK2RCDORlzdflKxIudPZ1fspEGTvHxrdUl54R1mOk=",
     "lastModified": 1795823210,
-    "public": true
-  },
-  "discord-phoenix-nix": {
-    "type": "github",
-    "owner": "1Hung1",
-    "repo": "discord-phoenix-nix",
-    "rev": "1bdc8e16a62ea2fc00266bebccfc0565e932f221",
-    "narHash": "sha256-78O9UJ4lINgO9Ga8sTLgQi/XbPpB5PQmnQH1qI2k2wA=",
-    "lastModified": 1797165868,
     "public": true
   },
   "flake-parts": {
@@ -94,6 +85,15 @@
     "rev": "02656785ab214fa1c9655f1beaaf0269eeeec2ca",
     "narHash": "sha256-f7Z4PmfnRxf7+37NN48ep+KsQauGtL5REE99pJtMNp8=",
     "lastModified": 1791644268,
+    "public": true
+  },
+  "nixcord": {
+    "type": "github",
+    "owner": "4evy",
+    "repo": "nixcord",
+    "rev": "eb4246bc6770aa07528fac3f793d86ed7aaca0a1",
+    "narHash": "sha256-s1JXN7nW8xn2RLlcH8h+vh6jNzT/ar93FPULb7tn0P0=",
+    "lastModified": 1797200029,
     "public": true
   },
   "nixpkgs": {

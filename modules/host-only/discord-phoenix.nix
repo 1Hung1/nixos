@@ -1,15 +1,49 @@
-{ inputs, ... }:
 {
-  # Register the external flake-parts aspect here.
-  imports = [
-    inputs.discord-phoenix-nix.flakeModules.aspect
-  ];
-
-  # Define your host-specific Home Manager module.
   flake.modules.homeManager.hosts-discord = { inputs, ... }: {
-    imports = [ inputs.self.modules.homeManager.discord-phoenix ];
-    programs.discord-phoenix = {
+    imports = [ inputs.nixcord.homeModules.nixcord ];
+    nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
+    programs.nixcord = {
       enable = true;
+      discord.phoenix = {
+        enable = true;
+        patch.enable = true;
+        sunbird = {
+          enable = true;
+          config = {
+            plugins = {
+              always-expand-roles.enable = true;
+              clear-urls.enable = true;
+              dearrow.enable = true;
+              disable-call-idle.enable = true;
+              desktop-themes.enable = true;
+              fakenitro.enable = true;
+              emoji-spam.enable = true;
+              fix-embeds.enable = true;
+              gif-provider-switcher.enable = true;
+              hide-composer-buttons.enable = true;
+              message-logger.enable = true;
+              member-count.enable = true;
+              message-latency.enable = true;
+              no-accidental-calls.enable = true;
+              no-ads.enable = true;
+              no-f1.enable = true;
+              no-telemetry.enable = true;
+              permissions-viewer.enable = true;
+              read-all.enable = true;
+              platform-indicators.enable = true;
+              relationship-notifier.enable = true;
+              scroll-speed-fix.enable = true;
+              session-notifier.enable = true;
+              show-timeout-duration.enable = true;
+              show-me-your-name.enable = true;
+              translate.enable = true;
+              valid-user.enable = true;
+              view-icons.enable = true;
+              voice-indicator.enable = true;
+            };
+          };
+        };
+      };
     };
   };
 }
