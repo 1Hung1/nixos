@@ -12,7 +12,6 @@ let
     # Import host-specific modules
     solstice
     hosts-protonvpn
-    hosts-openssh
     hosts-secrets
     hosts-discord
     hosts-secureboot
