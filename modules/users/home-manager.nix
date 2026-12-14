@@ -3,7 +3,7 @@
   flake.modules.nixos.home-manager = { inputs, pkgs, ... }: {
     # Home Manager settings
     home-manager = {
-      useGlobalPkgs = false;
+      useGlobalPkgs = true;
       useUserPackages = true;
       extraSpecialArgs = { inherit inputs; };
       backupCommand = pkgs.writeShellScript "hm-backup" ''
