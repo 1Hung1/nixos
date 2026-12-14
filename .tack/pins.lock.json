@@ -118,9 +118,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "4732e60886f0dd168371abcf9f06127d2e109887",
-    "narHash": "sha256-WW5/kO2wWNfQbUnyvTcA2NXL7hPH53ZNT8k+29b1MWg=",
-    "lastModified": 1797256895,
+    "rev": "102ad37c506cfa11607b041bb1f32e9c1cac1b36",
+    "narHash": "sha256-1Osaq+yF35yA671/SF37JNG2DXWeAKyj2Gpc/7yesyc=",
+    "lastModified": 1797257335,
     "public": true
   },
   "qtengine": {
