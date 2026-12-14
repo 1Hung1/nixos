@@ -1,7 +1,7 @@
 {
+  nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
   flake.modules.homeManager.hosts-discord = { inputs, ... }: {
     imports = [ inputs.nixcord.homeModules.nixcord ];
-    nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
     programs.nixcord = {
       enable = true;
       discord.phoenix = {
