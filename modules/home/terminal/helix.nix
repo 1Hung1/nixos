@@ -83,14 +83,14 @@
         };
 
         languages = {
-          language-server.alejandra = {
+          language-server.nixfmt = {
             command = "${pkgs.nixfmt-rs}/bin/nixfmt";
           };
           language = [
             {
               name = "nix";
               auto-format = true;
-              formatter.command = "${pkgs.nixpkgs-fmt}/bin/nixfmt";
+              formatter.command = "${pkgs.nixpkgs-rs}/bin/nixfmt";
             }
           ];
         };
