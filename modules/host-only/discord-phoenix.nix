@@ -1,9 +1,16 @@
+{ config, ... }:
 {
-  nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
-  flake.modules.homeManager.hosts-discord = { inputs, ... }: {
-    imports = [ inputs.nixcord.homeModules.nixcord ];
+  flake.modules.nixos.hosts-discord = { inputs, ... }: {
+    # import nixcord module
+    imports = [ inputs.nixcord.nixosModules.nixcord ];
+
+    # add discord phoenix to the allowed unfree packages list
+    nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
+
+    # setup and install nixcord and discord phoeni
     programs.nixcord = {
       enable = true;
+      user = config.flake.meta.owner.system-name;
       discord.phoenix = {
         enable = true;
         patch.enable = true;
