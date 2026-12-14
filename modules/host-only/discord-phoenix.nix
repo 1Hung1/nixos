@@ -5,7 +5,7 @@
     imports = [ inputs.nixcord.nixosModules.nixcord ];
 
     # add discord phoenix to the allowed unfree packages list
-    nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
+    # nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
 
     # setup and install nixcord and discord phoeni
     programs.nixcord = {
