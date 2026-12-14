@@ -40,7 +40,7 @@
         dock.show_dots = true;
         shell = {
           font_family = "Lilex Nerd Font Mono";
-          telemetry_enabled = true;
+          telemetry_enabled = false;
           polkit_agent = true;
           panel_anchor_bar = "default";
           password_style = "random";
