@@ -18,7 +18,10 @@
           push.autoSetupRemote = true;
         };
       };
-      difftastic.git.enable = true;
+      difftastic = {
+        git.enable = true;
+        enable = true;
+      };
     };
   };
 }
