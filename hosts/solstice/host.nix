@@ -23,6 +23,7 @@ let
         with config.flake.modules.homeManager; [
           solstice
           hosts-git
+          hosts-fcitx5
         ];
     }
   ];
