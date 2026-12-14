@@ -19,10 +19,11 @@ let
 
     # Import host-specfic Home Manager modules
     {
-      home-manager.users.hung.imports = with config.flake.modules.homeManager; [
-        solstice
-        hosts-git
-      ];
+      home-manager.users.${config.flake.meta.owner.system-name}.imports =
+        with config.flake.modules.homeManager; [
+          solstice
+          hosts-git
+        ];
     }
   ];
 in
