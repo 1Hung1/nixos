@@ -11,6 +11,11 @@
     programs.nixcord = {
       enable = true;
       user = config.flake.meta.owner.system-name;
+
+      # Phoenix + Sunbird is the only client we want; don't install regular
+      # Discord (and don't trip the "no Vencord/Equicord" warning).
+      discord.enable = false;
+
       discord.phoenix = {
         enable = true;
         patch.enable = true;
