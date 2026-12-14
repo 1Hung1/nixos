@@ -73,9 +73,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "luciole",
-    "rev": "019e9e81e1b5d8c4d56f9ecd48cb75f80a36b163",
-    "narHash": "sha256-YcOEo6FIkbqwB8tvWKK42kNUDMjg1Z6yq4T+9WGs4EA=",
-    "lastModified": 1797256869,
+    "rev": "0005e9057087d3924fe3b6f061bb8d81057f8e19",
+    "narHash": "sha256-OrLo4gV0JF9kNYSeZpy0Vk8KW3YjuUJMsdZsdd/wTZQ=",
+    "lastModified": 1797257131,
     "public": true
   },
   "nix-flatpak": {
@@ -144,9 +144,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "612abd99c7713c36c07567bd1126533b5c75dc48",
-    "narHash": "sha256-4lknZohnqxrnUgMvnxrdS9t2eUaJhp6aNgzhd8441Jo=",
-    "lastModified": 1797257263,
+    "rev": "153560b56d0db10b8eb4277abec8958bf9f6c173",
+    "narHash": "sha256-ps3e6cLB/5wVDlKZYm7qvuFL0aJ5x9dyQaYmo5lF7ns=",
+    "lastModified": 1797257498,
     "public": true
   }
 }
