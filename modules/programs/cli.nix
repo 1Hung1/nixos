@@ -6,6 +6,7 @@
       wget
       curl
       git
+      tokei
       fastfetch
     ];
     programs.zsh.enable = true;
