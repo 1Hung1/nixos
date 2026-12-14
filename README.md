@@ -2,10 +2,9 @@
 
 My personal NixOS configuration, built around **flake-parts**, the **dendritic pattern**, and **tack** for flake input management.
 
-The flake currently defines two personal `x86_64-linux` hosts:
+The flake currently defines one of my personal `x86_64-linux` hosts:
 
 - **`solstice`** — my daily-driver laptop, using LUKS + LVM.
-- **`helios`** — my mini PC, using LVM. (dead, drive died and everything is going downhill)
 
 These are examples of how I compose the modules, not generic installation targets.
 
@@ -22,7 +21,6 @@ The repository separates reusable feature modules from host composition:
 | `modules/meta.nix` | Central metadata for the owner and system state version |
 | `hosts/common.nix` | Shared module composition used by the hosts |
 | `hosts/solstice/` | Solstice host definition and machine-specific configuration |
-| `hosts/helios/` | Helios host definition and machine-specific configuration (doesn't exist anymore, died on me) |
 | `modules/core/` | Bootloader, kernel, keyboard, Nix settings, system settings, Tack integration |
 | `modules/services/` | System services such as audio, networking, greeter, and scheduler |
 | `modules/programs/` | Desktop, CLI, and Qt-related configuration |
@@ -85,6 +83,8 @@ The configurations in this repository are specific to my machines. The commands 
 
 ```sh
 sudo nixos-rebuild switch --flake .#solstice
+# or if you use doas
+doas nixos-rebuild switch --flake .#solstice
 ```
 
 I normally use `nh os switch` from the repository.
