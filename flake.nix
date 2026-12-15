@@ -2,7 +2,7 @@
   description = "1Hung1's nixos config";
 
   outputs =
-    args@{ self, ... }:
+    args@{ ... }:
     let
       inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
       import-tree = (import ./lib/import-tree.nix) { lib = inputs.nixpkgs.lib; };
