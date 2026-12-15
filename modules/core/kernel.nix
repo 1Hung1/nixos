@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.boot = { pkgs, ... }: {
+  flake.modules.nixos.kernel = { pkgs, ... }: {
     boot = {
       # Use latest kernel and set kernel cmdline
       kernelPackages = pkgs.linuxPackages_latest;

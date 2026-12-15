@@ -4,6 +4,7 @@
     # Core stuff
     system
     boot
+    kernel
     nix
     keyboard
 
