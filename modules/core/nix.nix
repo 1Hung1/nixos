@@ -1,4 +1,4 @@
-{ config, ... }:
+{ config, lib, ... }:
 {
   flake.modules.nixos.nix = {
     # Set Nix settings
@@ -36,7 +36,8 @@
     # Enable tack
     programs.tack.enable = true;
 
-    # Allow unfree packages
-    nixpkgs.config.allowUnfree = true;
+    # Only allow the unfree packages we actually use (nixcord's Discord Phoenix,
+    # including its -unwrapped and -payload derivations)
+    nixpkgs.config.allowUnfreePredicate = pkg: lib.hasPrefix "discord-phoenix" (lib.getName pkg);
   };
 }
