@@ -209,7 +209,7 @@ let
             # returns the original empty state
             new = callable;
           };
-        };
+      };
     in
     initial (config: config);
 in
