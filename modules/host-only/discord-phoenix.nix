@@ -31,6 +31,7 @@
               no-ads.enable = true;
               no-telemetry.enable = true;
               read-all.enable = true;
+              translate.enable = true;
             };
           };
         };
