@@ -21,7 +21,7 @@ The repository separates reusable feature modules from host composition:
 | `modules/meta.nix` | Central metadata for the owner and system state version |
 | `hosts/common.nix` | Shared module composition used by the hosts |
 | `hosts/solstice/` | Solstice host definition and machine-specific configuration |
-| `modules/core/` | Bootloader, kernel, keyboard, Nix settings, system settings, Tack integration |
+| `modules/core/` | Bootloader, kernel, keyboard, Nix/nh/tack settings, system settings |
 | `modules/services/` | System services such as audio, networking, greeter, and scheduler |
 | `modules/programs/` | Desktop, CLI, and Qt-related configuration |
 | `modules/home/` | Home Manager configuration for desktop, terminal, packages, Git, and user directories |
@@ -41,7 +41,7 @@ The root **`flake.nix`** is intentionally small:
   description = "1Hung1's nixos config";
 
   outputs =
-    args@{ self, ... }:
+    args@{ ... }:
     let
       inputs = (import ./.tack) { overrides = args.tackOverrides or { }; };
       import-tree = (import ./lib/import-tree.nix) { lib = inputs.nixpkgs.lib; };
