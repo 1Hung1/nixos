@@ -1,7 +1,6 @@
 {
   flake.modules.homeManager.solstice = {
     programs.umbriel = {
-      enable = true;
       settings = {
         output = {
           "eDP-1" = {
