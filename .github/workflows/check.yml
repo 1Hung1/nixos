@@ -1,0 +1,35 @@
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  config:
+    name: Format and evaluate
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Install Nix
+        uses: cachix/install-nix-action@v31
+        with:
+          github_access_token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Check formatting
+        run: git ls-files -z '*.nix' | xargs -0 -r nix fmt -- --check
+
+      - name: Evaluate configuration
+        # Forces full evaluation (NixOS + Home Manager) without building anything.
+        run: nix eval --raw .#nixosConfigurations.solstice.config.system.build.toplevel.drvPath

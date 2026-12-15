@@ -36,6 +36,10 @@ jobs:
       - name: Update Tack inputs
         run: nix run github:manic-systems/tack -- update
 
+      - name: Evaluate configuration
+        # Don't open a PR for an input update that no longer evaluates.
+        run: nix eval --raw .#nixosConfigurations.solstice.config.system.build.toplevel.drvPath
+
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
         with:
