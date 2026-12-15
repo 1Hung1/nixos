@@ -6,8 +6,7 @@
     services.fprintd.enable = true;
     services.fwupd.enable = true;
 
-    # Disable stuff i don't use
-    services.printing.enable = false;
+    # mkDefault-enabled by services.graphical-desktop; keep it off.
     services.speechd.enable = false;
   };
 }
