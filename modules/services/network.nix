@@ -1,12 +1,13 @@
 {
   flake.modules.nixos.services-network = { lib, ... }: {
-    # Enable networking
-    networking.networkmanager.enable = false;
-    networking.useNetworkd = true;
-    networking.wireless.iwd.enable = true;
-    networking.wireless.iwd.settings.General.EnableNetworkConfiguration = false;
-    networking.firewall.enable = true;
-    networking.hostName = lib.mkDefault "nixos-temp-name"; # change to your nixosConfiguration name
+    # Enable networking stuff
+    networking = {
+      networkmanager.enable = true;
+      wireless.iwd.enable = true;
+      wireless.iwd.settings.General.EnableNetworkConfiguration = false;
+      firewall.enable = true;
+      hostName = lib.mkDefault "nixos-temp-name"; # change to your nixosConfiguration name
+    };
 
     # DNS configuration
     services.resolved = {

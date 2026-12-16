@@ -9,6 +9,7 @@
         "video"
         "audio"
         "input"
+        "networkmanager"
       ];
       shell = pkgs.zsh;
       # Make sure to run passwd to set a password
