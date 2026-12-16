@@ -11,12 +11,12 @@
       mode = "0400";
     };
 
-    # Proton VPN private key secret
+    # Proton VPN private key secret, read by the NetworkManager secret agent.
     age.secrets.wireguard-protonvpn-key = {
       file = ../../secrets/wireguard-protonvpn-key.age;
-      owner = "systemd-network";
-      group = "systemd-network";
-      mode = "0640";
+      owner = "root";
+      group = "root";
+      mode = "0400";
     };
   };
 }
