@@ -43,8 +43,10 @@
           };
           wireguardPeers = [
             {
-              PublicKey = "FOJ0a5AFAg9qx7PyT5EPv2Puan799os+b9NT0gZEeFc=";
-              Endpoint = "194.180.33.6:51820";
+              PublicKey = "rKXFNhvVY+l4GE0STa1u3Yn/2hptVI6Dms/brS341zg=";
+              Endpoint = "37.19.201.130:51820";
+              # or if you want IPv6
+              # Endpoint = "[2a02:6ea0:d101:2282::10]:51820";
               AllowedIPs = [
                 "0.0.0.0/0"
                 "::/0"
@@ -83,6 +85,7 @@
           networkConfig = {
             DNS = [
               "10.2.0.1"
+              "2a07:b944::2:1"
             ];
             DNSDefaultRoute = true;
           };
