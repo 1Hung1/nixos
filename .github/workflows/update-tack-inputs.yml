@@ -1,4 +1,3 @@
-
 name: Update Tack inputs
 
 on:
@@ -32,6 +31,9 @@ jobs:
           extra_nix_config: |
             extra-substituters = https://cache.manic.systems
             extra-trusted-public-keys = cache.manic.systems-1:s6OZanN8Us8vRi0jVivP3qlMn0cYHBjBALKrNe5nH8s=
+
+      - name: Materialize Tack inputs
+        run: nix run --accept-flake-config github:manic-systems/tack -- materialize
 
       - name: Update Tack inputs
         run: nix run --accept-flake-config github:manic-systems/tack -- update
