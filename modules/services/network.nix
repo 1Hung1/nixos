@@ -2,6 +2,8 @@
   flake.modules.nixos.services-network = { lib, ... }: {
     # Enable networking stuff
     networking = {
+      useDHCP = false;
+      dhcpcd.enable = false;
       networkmanager = {
         enable = true;
         wifi.backend = "iwd";
