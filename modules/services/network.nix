@@ -5,13 +5,10 @@
       networkmanager = {
         enable = true;
         wifi.backend = "iwd";
+        dns = "systemd-resolved";
       };
-
-      wireless.iwd = {
-        enable = true;
-        settings.General.EnableNetworkConfiguration = false;
-      };
-
+      wireless.iwd.enable = true;
+      wireless.iwd.settings.General.EnableNetworkConfiguration = false;
       firewall.enable = true;
       hostName = lib.mkDefault "nixos-temp-name"; # change to your nixosConfiguration name
     };
