@@ -24,6 +24,7 @@ url = "noctalia:noctalia"
 
 [inputs.umbriel]
 url = "noctalia:umbriel"
+patches = ["patches/umbriel-fullscreen-above-layers.patch"]
 
 [inputs.noc-greeter]
 url = "noctalia:noctalia-greeter"

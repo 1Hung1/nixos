@@ -147,6 +147,19 @@
     "rev": "cb1073bddc9d0f3043e954751c61514d3534ce17",
     "narHash": "sha256-T5E6qexKamhDbnWgOfN/QK9RQA8lyuYC2ySdnDNzZLM=",
     "lastModified": 1797387490,
-    "public": true
+    "public": true,
+    "patched": {
+      "path": "/nix/store/a8rkw30arlm7c2w6bvj9m0fkc25hg5fd-source",
+      "narHash": "sha256-M/qIw8nHPKdf84tRauEoBrcqBFOciHKACaMpqbCOusE=",
+      "lastModified": 1797387490,
+      "patches": [
+        {
+          "source": "patches/umbriel-fullscreen-above-layers.patch",
+          "file": "patches/umbriel-fullscreen-above-layers.patch",
+          "sha256": "5b543ffbc0f22fcf9a6f5f792be8fdd5ae17405ecbc34826c98fa5077205317e"
+        }
+      ],
+      "diff": "51f918cd6f764cebdd54cac9a05d84708b53c7926b32259b81569b510fc140f6"
+    }
   }
 }
