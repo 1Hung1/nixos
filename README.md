@@ -99,7 +99,6 @@ Before creating or building your host, edit **[`modules/meta.nix`](modules/meta.
 |---|---|
 | `flake.meta.owner.name` | Your real name; used for Git identity |
 | `flake.meta.owner.email` | Your Git commit email address |
-| `flake.meta.owner.git-name` | Your GitHub username; used by the GitHub credential helper |
 | `flake.meta.owner.system-name` | Your Linux username; used for user ownership, Nix trusted-user configuration, and the home-directory-based flake path |
 | `flake.meta.stateVersion` | The NixOS state version appropriate for your installation; do not blindly set this to the latest release |
 

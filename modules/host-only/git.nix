@@ -4,7 +4,7 @@
     # set git host-only settings
     programs.git = {
       settings = {
-        user.name = config.flake.meta.owner.git-name;
+        user.name = config.flake.meta.owner.name;
         user.email = config.flake.meta.owner.email;
       };
     };
