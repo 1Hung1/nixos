@@ -20,20 +20,16 @@ url = "nix-community:home-manager"
 url = "gh:hercules-ci/flake-parts"
 
 [inputs.noctalia]
-url = "noctalia:noctalia/cachix"
-exclude_follow = ["nixpkgs"]
+url = "noctalia:noctalia"
 
 [inputs.umbriel]
-url = "noctalia:umbriel/cachix"
-exclude_follow = ["nixpkgs"]
+url = "noctalia:umbriel"
 
 [inputs.noc-greeter]
-url = "noctalia:noctalia-greeter/cachix"
-exclude_follow = ["nixpkgs"]
+url = "noctalia:noctalia-greeter"
 
 [inputs.luciole]
-url = "noctalia:luciole/cachix"
-exclude_follow = ["nixpkgs"]
+url = "noctalia:luciole"
 
 [inputs.qtengine]
 url = "gh:kossLAN/qtengine"
