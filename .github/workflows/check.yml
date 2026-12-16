@@ -27,6 +27,9 @@ jobs:
         with:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Materialize Tack inputs
+        run: nix run --accept-flake-config github:manic-systems/tack -- materialize
+
       - name: Check formatting
         run: git ls-files -z '*.nix' | xargs -0 -r nix fmt -- --check
 
