@@ -33,7 +33,6 @@
         previewMessage.enable = true;
         reactErrorDecoder.enable = true;
         readAllNotificationsButton.enable = true;
-        relationshipNotifier.enable = true;
         searchFix.enable = true;
         serverInfo.enable = true;
         shikiCodeblocks.enable = true;
