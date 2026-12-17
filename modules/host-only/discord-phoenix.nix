@@ -17,11 +17,9 @@
           config = {
             plugins = {
               clear-urls.enable = true;
-              desktop-themes.enable = true;
               fakenitro.enable = true;
               fix-embeds.enable = true;
               message-logger.enable = true;
-              no-ads.enable = true;
               no-telemetry.enable = true;
               read-all.enable = true;
               translate.enable = true;
