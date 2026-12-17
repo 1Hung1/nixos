@@ -4,18 +4,11 @@
     # import nixcord module
     imports = [ inputs.nixcord.nixosModules.nixcord ];
 
-    # add discord phoenix to the allowed unfree packages list
-    # nixpkgs.config.allowUnfreePackages = [ "discord-phoenix" ];
-
-    # setup and install nixcord and discord phoeni
+    # setup and install nixcord and discord phoenix
     programs.nixcord = {
       enable = true;
       user = config.flake.meta.owner.system-name;
-
-      # Phoenix + Sunbird is the only client we want; don't install regular
-      # Discord (and don't trip the "no Vencord/Equicord" warning).
       discord.enable = false;
-
       discord.phoenix = {
         enable = true;
         patch.enable = true;
