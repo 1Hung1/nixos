@@ -26,7 +26,6 @@
 
         settings = {
           theme = "noctalia";
-
           editor = {
             auto-pairs = false;
             color-modes = true;
@@ -69,7 +68,6 @@
               skip-levels = 1;
             };
           };
-
           keys = {
             normal = {
               space = {

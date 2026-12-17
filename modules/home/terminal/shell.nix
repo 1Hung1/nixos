@@ -13,11 +13,6 @@
         enableZshIntegration = true;
         useTheme = "hul10";
       };
-      nix-your-shell = {
-        enable = true;
-        enableZshIntegration = true;
-        nix-output-monitor.enable = true;
-      };
     };
   };
 }

@@ -1,6 +1,6 @@
 {
   flake.modules.homeManager.terminal = {
-    # Enable and setup scm/source code management stuff
+    # setup scm/source code management stuff
     programs = {
       git = {
         enable = true;
@@ -11,7 +11,6 @@
             pp = "pull -v";
             s = "status";
             c = "commit -m";
-            co = "checkout -b";
           };
           init.defaultBranch = "main";
           core.quotepath = "off";
@@ -19,8 +18,8 @@
         };
       };
       difftastic = {
-        git.enable = true;
         enable = true;
+        git.enable = true;
       };
     };
   };
