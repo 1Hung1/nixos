@@ -38,6 +38,9 @@ jobs:
       - name: Update Tack inputs
         run: nix run --accept-flake-config github:manic-systems/tack -- update
 
+      - name: Materialize Tack inputs again after update
+        run: nix run --accept-flake-config github:manic-systems/tack -- materialize
+
       - name: Evaluate configuration
         # Don't open a PR for an input update that no longer evaluates.
         run: nix eval --raw .#nixosConfigurations.solstice.config.system.build.toplevel.drvPath
