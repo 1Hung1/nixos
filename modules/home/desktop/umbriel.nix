@@ -104,7 +104,9 @@ in
 
           # Screenshots
           "Print" = "spawn noctalia msg screenshot-region";
+          "Mod+Shift+S" = "spawn noctalia msg screenshot-region";
           "Mod+Print" = "spawn noctalia msg screenshot-region --annotate";
+          "Mod+Alt+S" = "spawn noctalia msg screenshot-region --annotate";
         }
         // mkWorkspaceControls;
 
