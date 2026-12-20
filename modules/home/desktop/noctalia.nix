@@ -37,7 +37,6 @@
             thickness = 38;
           };
         };
-        dock.show_dots = true;
         shell = {
           font_family = "Lilex Nerd Font Mono";
           telemetry_enabled = false;
@@ -45,10 +44,7 @@
           panel_anchor_bar = "default";
           password_style = "random";
           show_close_buttons = false;
-          launcher = {
-            default_view = "all";
-            show_app_actions = true;
-          };
+          launcher.default_view = "all";
           panel = {
             transparency_mode = "glass";
             clipboard_placement = "attached";
@@ -82,9 +78,9 @@
           };
         };
         wallpaper = {
-          directory = "~/Pictures/Wallpapers";
+          directory = "~/Pictures";
           transition_on_startup = true;
-          default.path = "~/Pictures/Wallpapers/nixos.jpg";
+          default.path = "~/Pictures/wall.jpg";
         };
       };
     };
