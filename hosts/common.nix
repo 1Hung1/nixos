@@ -3,7 +3,7 @@
   flake.modules.nixos.common.imports = with config.flake.modules.nixos; [
     # Core stuff
     system
-    kernel
+    boot
     nix
 
     # Services
