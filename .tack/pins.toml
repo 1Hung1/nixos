@@ -41,9 +41,6 @@ url = "gh:ryantm/agenix"
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
 
-[inputs.helix]
-url = "gh:helix-editor/helix"
-
 [inputs.nix-flatpak]
 url = "gh:gmodena/nix-flatpak"
 

@@ -3,7 +3,6 @@
     "agenix": "github:ryantm/agenix",
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
-    "helix": "github:helix-editor/helix",
     "home-manager": "github:nix-community/home-manager",
     "lanzaboote": "github:nix-community/lanzaboote",
     "luciole": "github:noctalia-dev/luciole",
@@ -40,15 +39,6 @@
     "rev": "4166bc4dcc5468aace6e279b5b90fe3765e204d0",
     "narHash": "sha256-JF1ecclZ4c9Ttkzw7O7Ne+NZGm2C74OaVBpD+dgXxaU=",
     "lastModified": 1797655202,
-    "public": true
-  },
-  "helix": {
-    "type": "github",
-    "owner": "helix-editor",
-    "repo": "helix",
-    "rev": "ffcec2edeb996a0169ca50e5d3e707cf1a1fb4b4",
-    "narHash": "sha256-jdHB5/uvwrlDis0ER0b6EfqElXqwJUSOj9g1fdxUqGQ=",
-    "lastModified": 1796020228,
     "public": true
   },
   "home-manager": {
