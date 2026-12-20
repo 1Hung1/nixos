@@ -1,5 +1,5 @@
 {
-  flake.modules.nixos.kernel = { pkgs, ... }: {
+  flake.modules.nixos.boot = { pkgs, ... }: {
     boot = {
       # Use latest kernel and set kernel cmdline
       kernelPackages = pkgs.linuxPackages_latest;
@@ -15,11 +15,6 @@
         "i915.enable_fbc=1"
         "i915.enable_dc=2"
       ];
-
-      # Make all audio spec devices not go into power-save
-      extraModprobeConfig = ''
-        options snd_usb_audio power_save=0
-      '';
     };
   };
 }
