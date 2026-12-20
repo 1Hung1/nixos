@@ -23,9 +23,7 @@ in
       enable = true;
 
       settings = {
-        include.optional.files = [
-          "~/.config/umbriel/noctalia.toml"
-        ];
+        include.optional.files = [ "~/.config/umbriel/noctalia.toml" ];
 
         # General settings
         general = {
