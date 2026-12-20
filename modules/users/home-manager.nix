@@ -19,7 +19,7 @@
         base
         desktop
         terminal
-        user-dirs
+        wallpaper
       ];
     };
   };
