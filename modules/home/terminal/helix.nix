@@ -12,7 +12,7 @@
             color-modes = true;
             bufferline = "multiple";
             scrolloff = 100;
-            mouse = true;
+            mouse = false;
             popup-border = "all";
             end-of-line-diagnostics = "hint";
             cursor-shape.insert = "bar";
