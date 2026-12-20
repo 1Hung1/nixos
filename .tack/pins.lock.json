@@ -4,7 +4,6 @@
     "flake-parts": "github:hercules-ci/flake-parts",
     "helium": "github:schembriaiden/helium-browser-nix-flake",
     "home-manager": "github:nix-community/home-manager",
-    "lanzaboote": "github:nix-community/lanzaboote",
     "nix-flatpak": "github:gmodena/nix-flatpak",
     "nixcord": "github:4evy/nixcord",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
@@ -46,15 +45,6 @@
     "rev": "6249d08823f93dc35cb6fdfaeab58acce9de216a",
     "narHash": "sha256-c9rrvbLgGgexQwot/5DPVymKy+qTZk0YuGo+g38OV9I=",
     "lastModified": 1797631142,
-    "public": true
-  },
-  "lanzaboote": {
-    "type": "github",
-    "owner": "nix-community",
-    "repo": "lanzaboote",
-    "rev": "69c7f74b872aae4f360bdd0050106e0fddfed7aa",
-    "narHash": "sha256-Yb47Gb1KlSGsedQuAqdDz/NNr9goz9PI+uCBDybN9Cs=",
-    "lastModified": 1794657966,
     "public": true
   },
   "nix-flatpak": {

@@ -38,9 +38,6 @@ url = "gh:schembriaiden/helium-browser-nix-flake"
 [inputs.nix-flatpak]
 url = "gh:gmodena/nix-flatpak"
 
-[inputs.lanzaboote]
-url = "nix-community:lanzaboote"
-
 [inputs.nixcord]
 url = "gh:4evy/nixcord"
 

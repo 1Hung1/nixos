@@ -14,7 +14,6 @@ let
     hosts-protonvpn
     hosts-secrets
     hosts-discord
-    hosts-secureboot
     user-password
 
     # Import host-specfic Home Manager modules
