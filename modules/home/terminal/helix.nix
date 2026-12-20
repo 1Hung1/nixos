@@ -4,25 +4,7 @@
       helix = {
         enable = true;
         defaultEditor = true;
-        package = inputs.helix.packages.${pkgs.stdenv.hostPlatform.system}.default.override {
-          includeGrammarIf =
-            grammar:
-            builtins.elem grammar.name [
-              "bash"
-              "c-sharp"
-              "json"
-              "markdown"
-              "markdown_inline"
-              "nix"
-              "python"
-              "regex"
-              "toml"
-            ];
-        };
-        extraPackages = with pkgs; [
-          nixd
-          nixfmt-rs
-        ];
+        package = inputs.helix.packages.${pkgs.stdenv.hostPlatform.system}.default;
 
         settings = {
           theme = "noctalia";

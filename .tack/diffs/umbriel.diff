@@ -1,7 +1,7 @@
 diff --git a/src/output/output.cpp b/src/output/output.cpp
 --- a/src/output/output.cpp
 +++ b/src/output/output.cpp
-@@ -1391,19 +1391,33 @@
+@@ -1460,19 +1460,33 @@
    bool Output::fullscreenCoversOutput() const {
      const Workspace* workspace = m_workspaceGroup != nullptr ? m_workspaceGroup->active() : nullptr;
      const wlr_box box = layoutBox();
