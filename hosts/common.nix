@@ -13,7 +13,7 @@
     services-audio
     services-network
     services-journald
-    services-noc-greeter
+    services-greeter
     services-flatpak
 
     # Programs

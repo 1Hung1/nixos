@@ -8,7 +8,6 @@
     "nix-flatpak": "github:gmodena/nix-flatpak",
     "nixcord": "github:4evy/nixcord",
     "nixpkgs": "github:nixos/nixpkgs/nixos-unstable",
-    "noc-greeter": "github:noctalia-dev/noctalia-greeter",
     "noctalia": "github:noctalia-dev/noctalia",
     "qtengine": "github:kossLAN/qtengine",
     "umbriel": "github:noctalia-dev/umbriel"
@@ -83,15 +82,6 @@
     "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
     "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
     "lastModified": 1797460341,
-    "public": true
-  },
-  "noc-greeter": {
-    "type": "github",
-    "owner": "noctalia-dev",
-    "repo": "noctalia-greeter",
-    "rev": "6d716f5026b3144a5e2feeaa246008e8e10dcaa1",
-    "narHash": "sha256-5G18AdXEy27KcxxyF/WT4gqIaA3rk/4GdJ7NozaliTw=",
-    "lastModified": 1797361563,
     "public": true
   },
   "noctalia": {
