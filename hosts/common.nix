@@ -5,7 +5,6 @@
     system
     kernel
     nix
-    keyboard
 
     # Services
     services-main
