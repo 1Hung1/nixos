@@ -4,12 +4,8 @@
       systemd-boot = {
         enable = true;
         configurationLimit = 4;
-        consoleMode = "max";
       };
-      efi = {
-        canTouchEfiVariables = true;
-        efiSysMountPoint = "/boot";
-      };
+      efi.canTouchEfiVariables = true;
       timeout = 0;
     };
     services.bootvine.enable = true;
