@@ -1,6 +1,7 @@
 { config, ... }:
 {
   flake.modules.nixos.users = { pkgs, ... }: {
+    users.mutableUsers = false;
     # Define a user account
     users.users.${config.flake.meta.owner.system-name} = {
       isNormalUser = true;
