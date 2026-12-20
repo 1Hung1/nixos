@@ -29,9 +29,6 @@ patches = ["patches/umbriel-fullscreen-above-layers.patch"]
 [inputs.noc-greeter]
 url = "noctalia:noctalia-greeter"
 
-[inputs.luciole]
-url = "noctalia:luciole"
-
 [inputs.qtengine]
 url = "gh:kossLAN/qtengine"
 
