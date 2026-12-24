@@ -5,13 +5,13 @@
       vpnToggle = pkgs.writeShellScriptBin "vpn" ''
         case "$1" in
           up|on)
-            nmcli connection up ProtonVPN && echo "Proton VPN: ON"
+            doas nmcli connection up ProtonVPN && echo "Proton VPN: ON"
             ;;
           down|off)
-            nmcli connection down ProtonVPN && echo "Proton VPN: OFF"
+            doas nmcli connection down ProtonVPN && echo "Proton VPN: OFF"
             ;;
           status)
-            if nmcli -t -f NAME connection show --active | grep -Fxq "ProtonVPN"; then
+            if doas nmcli -t -f NAME connection show --active | grep -Fxq "ProtonVPN"; then
               echo "Proton VPN: ON"
             else
               echo "Proton VPN: OFF"
@@ -19,10 +19,10 @@
             ;;
           *)
             # Toggle automatically if no argument is passed
-            if nmcli -t -f NAME connection show --active | grep -Fxq "ProtonVPN"; then
-              nmcli connection down ProtonVPN && echo "Proton VPN: OFF"
+            if doas nmcli -t -f NAME connection show --active | grep -Fxq "ProtonVPN"; then
+              doas nmcli connection down ProtonVPN && echo "Proton VPN: OFF"
             else
-              nmcli connection up ProtonVPN && echo "Proton VPN: ON"
+              doas nmcli connection up ProtonVPN && echo "Proton VPN: ON"
             fi
             ;;
         esac
