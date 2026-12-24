@@ -1,3 +1,4 @@
+{ config, ... }:
 {
   flake.modules.nixos.hosts-secrets = {
     # agenix uses the SSH host key as its identity. Keep host-key generation
@@ -11,11 +12,11 @@
       mode = "0400";
     };
 
-    # Proton VPN private key secret, read by the NetworkManager secret agent.
+    # Proton VPN private key secret
     age.secrets.wireguard-protonvpn-key = {
       file = ../../secrets/wireguard-protonvpn-key.age;
-      owner = "root";
-      group = "root";
+      owner = config.flake.meta.owner.system-name;
+      group = config.flake.meta.owner.system-name;
       mode = "0400";
     };
   };
