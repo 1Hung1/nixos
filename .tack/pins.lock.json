@@ -60,9 +60,9 @@
     "type": "github",
     "owner": "4evy",
     "repo": "nixcord",
-    "rev": "4b684b6fbe2002e7d5a034e8636df30e772bc3bb",
-    "narHash": "sha256-XLYGtDXvzhECchfNHyHwhSLbeknZCW57WWMt84Y2h+4=",
-    "lastModified": 1798079368,
+    "rev": "1ab991a0b35c99ac292f047da3da466c11db047f",
+    "narHash": "sha256-Gw0oxh7StAUhZ+HOP+Xo3DFPMNYaMT8/SX0V1x8WAIw=",
+    "lastModified": 1798088438,
     "public": true
   },
   "nixpkgs": {
@@ -104,13 +104,13 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "00c83d84360c94f916160c203ee415c2cdc86144",
-    "narHash": "sha256-eluGF57b2Fv3WA9XiNeIF9p3LkPM9eGLCLiqaBW/EW8=",
-    "lastModified": 1798079598,
+    "rev": "e78179c96b0b0568d473abc6535d860fd915c090",
+    "narHash": "sha256-zCORgCPySQjqXXvBvyrwnU6R5+yhkesDBSl27J/gHrc=",
+    "lastModified": 1798082760,
     "patched": {
-      "path": "/nix/store/izlfy5qd3ghprhkhy8c22xyciq7wnj9q-source",
-      "narHash": "sha256-e7uql6btGL/GmeYdMumXenCfBGdFPZfky7YOq9rvbkA=",
-      "lastModified": 1798079598,
+      "path": "/nix/store/xdg26mm4y3apk9qg9dq1jydi8hgwrzgd-source",
+      "narHash": "sha256-gSFo2k4R0oKebHSHAG5Oxgp4GuZJ+X44ZWmwCiZPvzM=",
+      "lastModified": 1798082760,
       "patches": [
         {
           "source": "patches/umbriel-fullscreen-above-layers.patch",
