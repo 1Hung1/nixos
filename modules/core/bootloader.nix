@@ -4,6 +4,7 @@
       systemd-boot = {
         enable = true;
         configurationLimit = 4;
+        consoleMode = "max";
       };
       efi.canTouchEfiVariables = true;
       timeout = 0;
