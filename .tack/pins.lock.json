@@ -42,9 +42,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "46141248e1f027240150fe3c140c25ec66523efa",
-    "narHash": "sha256-jG8yArUAT/y+3AZhlIkb5jQvKiLwk5zS7Osvq5U5FvY=",
-    "lastModified": 1798081427,
+    "rev": "b6cc56a63aff4bbf35f9b147820d3ff55a4acdce",
+    "narHash": "sha256-yM6W4sQ/zq3zhPxuGWHf+3YWEmdH2kLDiOzrBLToFt4=",
+    "lastModified": 1798249372,
     "public": true
   },
   "nix-flatpak": {
@@ -60,9 +60,9 @@
     "type": "github",
     "owner": "4evy",
     "repo": "nixcord",
-    "rev": "d74e0534f0f3c377ec8bd80f3521133445df428b",
-    "narHash": "sha256-VYADXik4mumrTyaM9bjMAQcU94VmToNEH9ZJxQEUizw=",
-    "lastModified": 1798171424,
+    "rev": "5ce1b4274d8d57c2d1818054fde060e7f7a826ca",
+    "narHash": "sha256-wFXn7pXTPBA8ecTuGqYU5dF17L2CG7FsdhkK7yb+Fco=",
+    "lastModified": 1798256515,
     "public": true
   },
   "nixpkgs": {
@@ -78,9 +78,9 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "noctalia",
-    "rev": "4990542c2812b4edc6da6148cc95446eeb444096",
-    "narHash": "sha256-DGA/a9jHyTB1qAedgil4eMT6clkTAQgRlUFwGGxNM2g=",
-    "lastModified": 1798072407,
+    "rev": "75567806512148785942533c525e9a6f11d6ee3b",
+    "narHash": "sha256-IZGtjjYusNZOTJduSlwYMMcNYdF+Z9QtldmZjiyylVE=",
+    "lastModified": 1798276497,
     "public": true
   },
   "qtengine": {
@@ -104,13 +104,13 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "7715b5890b61a92da2dad2f799e4b64990998cb4",
-    "narHash": "sha256-teYwcqHuM/obN9c5F9VcLRIGBY5TWyFomX+TZrh++Ts=",
-    "lastModified": 1798155414,
+    "rev": "e7d7b6b0c2e0dd0f61c88a542850234d0198743e",
+    "narHash": "sha256-Jrw7gsUnM2bwjEkEwaPHIzl7TEk1DXJfCDcfQep9x5A=",
+    "lastModified": 1798273553,
     "patched": {
-      "path": "/nix/store/m38hx79ngmvw0qnr2i2az9pvn3x1c9v7-source",
-      "narHash": "sha256-yqkmzd9R//XLJlSKqbI08a+VqF74+JGX6BTgjcZkzP8=",
-      "lastModified": 1798155414,
+      "path": "/nix/store/8p4377aflhjl95bxlhc215ssvqa70nq6-source",
+      "narHash": "sha256-l3YbxdPVbh65L4Yd/v0JyrRHuT/hw1Op/KMmuA6El9I=",
+      "lastModified": 1798273553,
       "patches": [
         {
           "source": "patches/umbriel-fullscreen-above-layers.patch",
