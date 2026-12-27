@@ -12,7 +12,6 @@
     services-network
     services-journald
     services-greeter
-    services-flatpak
 
     # Programs
     programs-desktop

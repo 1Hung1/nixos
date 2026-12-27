@@ -35,9 +35,6 @@ url = "gh:ryantm/agenix"
 [inputs.helium]
 url = "gh:schembriaiden/helium-browser-nix-flake"
 
-[inputs.nix-flatpak]
-url = "gh:gmodena/nix-flatpak"
-
 [inputs.nixcord]
 url = "gh:4evy/nixcord"
 
