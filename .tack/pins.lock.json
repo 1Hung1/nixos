@@ -41,9 +41,9 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
-    "narHash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw=",
-    "lastModified": 1798514847,
+    "rev": "92be9b8251824b857fdc27ace1b413b00a3a53d3",
+    "narHash": "sha256-UJsOFe6Ii5MK8bjpIAvvWugGlc5MQIulBgBoJhVvVmI=",
+    "lastModified": 1798625128,
     "public": true
   },
   "nixcord": {
@@ -59,9 +59,9 @@
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "08188e72276848880a783b2a36619fe3766f3173",
-    "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
-    "lastModified": 1798271609,
+    "rev": "0a961f2ba865a8881a7689536f72d7a37a9b0c9b",
+    "narHash": "sha256-cFFBlN1oB3vUYCTO5xXnLITRXejvLt/Nu7qx63hJFRs=",
+    "lastModified": 1798585937,
     "public": true
   },
   "noctalia": {
@@ -94,21 +94,21 @@
     "type": "github",
     "owner": "noctalia-dev",
     "repo": "umbriel",
-    "rev": "ad6a09d403695306d3c50f23c6d13594e56ca3a5",
-    "narHash": "sha256-iGv6FTQjtlI0StzMaVuAkXYmRKKdfA9eueE6jO8Zi/A=",
-    "lastModified": 1798514456,
+    "rev": "71e0de9be2e27ff4e9d23d84d05cf1f8eb5f8a65",
+    "narHash": "sha256-/X4QJXWVyYDxWPuRsjGcxuV35lzZEVmjxbJ2R8NvN3g=",
+    "lastModified": 1798681805,
     "patched": {
-      "path": "/nix/store/y9z14m0w7a6f13n83fyfsdnvygd7lv4a-source",
-      "narHash": "sha256-3lxCRIHRTNU+fNbdlYLeP5cEh//YdbIkvpCgNBLMj1I=",
-      "lastModified": 1798514456,
+      "path": "/nix/store/jpkm948pm4ah2p5sf1w3gqw9vfgj4n7i-source",
+      "narHash": "sha256-x7R4NoXhQ4gELyWNKS62rBhi0oFPZ+wxPwZGafSNr3E=",
+      "lastModified": 1798681805,
       "patches": [
         {
           "source": "patches/umbriel-fullscreen-above-layers.patch",
           "file": "patches/umbriel-fullscreen-above-layers.patch",
-          "sha256": "5b543ffbc0f22fcf9a6f5f792be8fdd5ae17405ecbc34826c98fa5077205317e"
+          "sha256": "90f76fbe081ba4b3aefad030b815886b307b90755384690eb0a94335ef451be3"
         }
       ],
-      "diff": "c2a3e8a2acb031406a1d6881eb30903658d97db9ba3474daab0cb0093d3a0ce1"
+      "diff": "9da34d1e1613b538a7a1b361c1f48ebb86d10cd5be76e884a148255bd6ed758e"
     }
   }
 }
