@@ -1,0 +1,24 @@
+# .tangled/workflows/check.yml
+
+when:
+  - event: push
+    branch: main
+  - event: pull_request
+    branch: main
+  - event: manual
+
+engine: microvm
+image: nixos
+
+steps:
+  - name: Materialize Tack inputs
+    command: |
+      nix run --accept-flake-config github:manic-systems/tack -- materialize
+
+  - name: Check formatting
+    command: |
+      nix fmt . -- --check
+
+  - name: Evaluate solstice configuration
+    command: |
+      nix eval --raw .#nixosConfigurations.solstice.config.system.build.toplevel.drvPath
