@@ -9,6 +9,5 @@
       efi.canTouchEfiVariables = true;
       timeout = 0;
     };
-    services.bootvine.enable = true;
   };
 }
