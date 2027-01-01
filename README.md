@@ -2,6 +2,8 @@
 
 My personal NixOS configuration, built around **flake-parts**, the **dendritic pattern**, and **tack** for flake input management.
 
+Also mirrored to [github](https://github.com/1Hung1/nixos)
+
 The flake currently defines one of my personal `x86_64-linux` hosts:
 
 - **`solstice`** — my daily-driver laptop, using LUKS + LVM.
@@ -75,7 +77,7 @@ Do not edit `.tack/pins.lock.json` or the generated `.tack/default.nix` manually
 Clone the repository:
 
 ```sh
-git clone https://github.com/1Hung1/nixos.git ~/nixos
+git clone https://tangled.org/hung-gia-le.tngl.sh/nixos ~/nixos
 cd ~/nixos
 ```
 
