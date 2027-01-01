@@ -12,9 +12,12 @@ image: nixos
 
 dependencies:
   - git
-  - tangled-cli
 
 steps:
+  - name: Install Tangled CLI
+    command: |
+      nix profile install nixpkgs#tangled-cli
+  
   - name: Update Tack inputs and open pull request
     command: |
       set -euo pipefail
