@@ -1,8 +1,9 @@
+> [!IMPORTANT]
+> **This is my old config** This repository no longer receives changes and will be archived. Check my new config at **[tangled](https://tangled.org/hung-gia-le.tngl.sh/nixos)**
+
 # nixos
 
 My personal NixOS configuration, built around **flake-parts**, the **dendritic pattern**, and **tack** for flake input management.
-
-Also mirrored to [github](https://github.com/1Hung1/nixos)
 
 The flake currently defines one of my personal `x86_64-linux` hosts:
 
